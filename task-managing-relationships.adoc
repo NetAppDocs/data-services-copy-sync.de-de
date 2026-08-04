@@ -18,6 +18,7 @@ Sie können Synchronisierungsbeziehungen in NetApp Copy and Sync jederzeit verwa
 
 
 
+[[perform-an-immediate-data-sync]]
 == Führen Sie eine sofortige Datensynchronisierung durch
 
 Anstatt auf die nächste geplante Synchronisierung zu warten, können Sie Daten sofort zwischen Quelle und Ziel synchronisieren.
@@ -33,6 +34,7 @@ Anstatt auf die nächste geplante Synchronisierung zu warten, können Sie Daten 
 
 
 
+[[accelerate-sync-performance]]
 == Beschleunigen Sie die Synchronisierungsleistung
 
 Beschleunigen Sie die Leistung einer Synchronisierungsbeziehung, indem Sie der Gruppe, die die Beziehung verwaltet, einen zusätzlichen Datenbroker hinzufügen.  Der zusätzliche Datenbroker muss ein _neuer_ Datenbroker sein.
@@ -61,6 +63,7 @@ Copy and Sync fügt den neuen Datenbroker der Gruppe hinzu.  Die Leistung der n�
 
 
 
+[[update-credentials]]
 == Anmeldeinformationen aktualisieren
 
 Sie können den Datenbroker mit den neuesten Anmeldeinformationen der Quelle oder des Ziels in einer vorhandenen Synchronisierungsbeziehung aktualisieren.  Das Aktualisieren der Anmeldeinformationen kann hilfreich sein, wenn Ihre Sicherheitsrichtlinien eine regelmäßige Aktualisierung der Anmeldeinformationen erfordern.
@@ -86,11 +89,10 @@ Kopieren und Synchronisieren aktualisiert die Anmeldeinformationen auf dem Daten
 
 
 
+[[set-up-notifications]]
 == Benachrichtigungen einrichten
 
 Über eine *Benachrichtigungs*-Einstellung für jede Synchronisierungsbeziehung können Sie auswählen, ob Sie Kopier- und Synchronisierungsbenachrichtigungen im Benachrichtigungscenter der NetApp Konsole erhalten möchten.  Sie können Benachrichtigungen für erfolgreiche, fehlgeschlagene und abgebrochene Datensynchronisierungen aktivieren.
-
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-notification-center.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 Darüber hinaus können Sie Benachrichtigungen auch per E-Mail erhalten.
 
@@ -117,6 +119,7 @@ Sie erhalten jetzt Kopier- und Synchronisierungsbenachrichtigungen im Benachrich
 
 
 
+[[change-the-settings-for-a-sync-relationship]]
 == Ändern der Einstellungen für eine Synchronisierungsbeziehung
 
 Ändern Sie Einstellungen, die definieren, wie Quelldateien und -ordner synchronisiert und am Zielspeicherort verwaltet werden.
@@ -210,12 +213,14 @@ ACL – Zugriffskontrollliste:: Kopieren Sie nur ACLs, nur Dateien oder ACLs und
 
 
 
+[[delete-relationships]]
 == Beziehungen löschen
 
 Sie können eine Synchronisierungsbeziehung löschen, wenn Sie keine Daten mehr zwischen Quelle und Ziel synchronisieren müssen.  Durch diese Aktion werden weder die Data Broker-Gruppe (oder die einzelnen Data Broker-Instanzen) noch die Daten aus dem Ziel gelöscht.
 
 
 
+[[option-1-delete-a-single-sync-relationship]]
 === Option 1: Löschen einer einzelnen Synchronisierungsbeziehung
 
 .Schritte
@@ -228,6 +233,7 @@ Kopieren und Synchronisieren löscht die Synchronisierungsbeziehung.
 
 
 
+[[option-2-delete-multiple-sync-relationships]]
 === Option 2: Mehrere Synchronisierungsbeziehungen löschen
 
 .Schritte

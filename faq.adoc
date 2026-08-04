@@ -18,12 +18,14 @@ Diese FAQ können hilfreich sein, wenn Sie nur schnell eine Antwort auf eine Fra
 
 
 
+[[getting-started]]
 == Erste Schritte
 
 Die folgenden Fragen beziehen sich auf die ersten Schritte mit NetApp Copy and Sync.
 
 
 
+[[how-does-netapp-copy-and-sync-work]]
 === Wie funktioniert NetApp Copy and Sync ?
 
 Copy and Sync verwendet die NetApp Data Broker-Software, um Daten von einer Quelle mit einem Ziel zu synchronisieren (dies wird als _Synchronisierungsbeziehung_ bezeichnet).
@@ -34,12 +36,14 @@ Nach dem ersten Kopieren synchronisiert Copy and Sync alle geänderten Daten bas
 
 
 
+[[how-does-the-14-day-free-trial-work]]
 === Wie funktioniert die 14-tägige kostenlose Testversion?
 
 Die 14-tägige kostenlose Testversion beginnt, wenn Sie sich für Copy and Sync anmelden.  Für die von Ihnen erstellten Kopier- und Synchronisierungsbeziehungen fallen 14 Tage lang keine NetApp -Gebühren an.  Es fallen jedoch weiterhin alle Ressourcengebühren für alle von Ihnen bereitgestellten Datenbroker an.
 
 
 
+[[how-much-does-copy-and-sync-cost]]
 === Wie viel kostet Copy and Sync?
 
 Mit der Verwendung von Copy and Sync sind zwei Arten von Kosten verbunden: Servicegebühren und Ressourcengebühren.
@@ -66,12 +70,14 @@ Die Ressourcengebühren beziehen sich auf die Rechen- und Speicherkosten für de
 
 
 
+[[how-is-copy-and-sync-billed-and-how-do-i-manage-my-subscription]]
 === Wie wird Copy and Sync abgerechnet und wie verwalte ich mein Abonnement?
 
 Es gibt zwei Möglichkeiten, nach Ablauf Ihrer 14-tägigen kostenlosen Testversion für Synchronisierungsbeziehungen zu bezahlen.  Die erste Möglichkeit besteht darin, ein Abonnement bei AWS oder Azure abzuschließen, bei dem Sie nach Verbrauch oder jährlich zahlen können.  Die zweite Möglichkeit besteht darin, Lizenzen direkt von NetApp zu erwerben.  In jedem Fall wird Ihr Abonnement über den Marktplatz Ihres Anbieters und *nicht* über die Copy-and-Sync-Benutzeroberfläche verwaltet.
 
 
 
+[[can-i-use-copy-and-sync-outside-the-cloud]]
 === Kann ich Copy and Sync außerhalb der Cloud verwenden?
 
 Ja, Sie können Copy and Sync in einer Nicht-Cloud-Architektur verwenden.  Quelle und Ziel können sich vor Ort befinden, ebenso wie die Datenbroker-Software.
@@ -84,30 +90,35 @@ Beachten Sie die folgenden wichtigen Punkte zur Verwendung von Copy and Sync au�
 
 
 
+[[how-do-i-access-copy-and-sync]]
 === Wie greife ich auf „Kopieren und Synchronisieren“ zu?
 
 Kopieren und Synchronisieren ist über die NetApp Console verfügbar.  Wählen Sie in der linken Navigation der Konsole *Mobilität* > *Kopieren und Synchronisieren*.
 
 
 
+[[whats-a-data-broker-group]]
 === Was ist eine Datenbrokergruppe?
 
 Jeder Datenbroker gehört zu einer Datenbrokergruppe.  Durch die Gruppierung von Datenbrokern lässt sich die Leistung von Synchronisierungsbeziehungen verbessern.
 
 
 
+[[supported-sources-and-targets]]
 == Unterstützte Quellen und Ziele
 
 Die folgenden Fragen beziehen sich auf die Quelle und die Ziele, die in einer Synchronisierungsbeziehung unterstützt werden.
 
 
 
+[[which-sources-and-targets-does-copy-and-sync-support]]
 === Welche Quellen und Ziele werden von Copy and Sync unterstützt?
 
 Copy and Sync unterstützt viele verschiedene Arten von Synchronisierungsbeziehungen. link:reference-supported-relationships.html["Gesamte Liste anzeigen"] .
 
 
 
+[[what-versions-of-nfs-and-smb-does-copy-and-sync-support]]
 === Welche Versionen von NFS und SMB werden von Copy and Sync unterstützt?
 
 Copy and Sync unterstützt NFS Version 3 und höher sowie SMB Version 1 und höher.
@@ -116,6 +127,7 @@ link:reference-requirements.html["Erfahren Sie mehr über die Synchronisierungsa
 
 
 
+[[when-amazon-s3-is-the-target-can-the-data-be-tiered-to-a-specific-s3-storage-class]]
 === Wenn Amazon S3 das Ziel ist, können die Daten auf eine bestimmte S3-Speicherklasse verschoben werden?
 
 Ja, Sie können eine bestimmte S3-Speicherklasse auswählen, wenn AWS S3 das Ziel ist:
@@ -131,6 +143,7 @@ Ja, Sie können eine bestimmte S3-Speicherklasse auswählen, wenn AWS S3 das Zie
 
 
 
+[[what-about-storage-tiers-for-azure-blob-storage]]
 === Was ist mit Speicherebenen für Azure Blob Storage?
 
 Sie können eine bestimmte Azure Blob-Speicherebene auswählen, wenn ein Blob-Container das Ziel ist:
@@ -141,6 +154,7 @@ Sie können eine bestimmte Azure Blob-Speicherebene auswählen, wenn ein Blob-Co
 
 
 
+[[do-you-support-google-cloud-storage-tiers]]
 === Unterstützen Sie Google Cloud-Speicherebenen?
 
 Ja, Sie können eine bestimmte Speicherklasse auswählen, wenn ein Google Cloud Storage-Bucket das Ziel ist:
@@ -153,12 +167,14 @@ Ja, Sie können eine bestimmte Speicherklasse auswählen, wenn ein Google Cloud 
 
 
 
+[[networking]]
 == Vernetzung
 
 Die folgenden Fragen beziehen sich auf die Netzwerkanforderungen für Copy and Sync.
 
 
 
+[[what-are-the-networking-requirements-for-copy-and-sync]]
 === Welche Netzwerkanforderungen gelten für Copy and Sync?
 
 Die Copy-and-Sync-Umgebung erfordert, dass eine Datenbrokergruppe über das ausgewählte Protokoll oder die Objektspeicher-API (Amazon S3, Azure Blob, IBM Cloud Object Storage) mit der Quelle und dem Ziel verbunden ist.
@@ -169,6 +185,7 @@ Weitere Einzelheiten erfahren Sie unterlink:reference-networking.html["Überprü
 
 
 
+[[can-i-use-a-proxy-server-with-the-data-broker]]
 === Kann ich mit dem Datenbroker einen Proxyserver verwenden?
 
 Ja.
@@ -179,12 +196,14 @@ Die einzige Einschränkung des Proxyservers besteht bei der Verwendung der Data-
 
 
 
+[[data-synchronization]]
 == Datensynchronisation
 
 Die folgenden Fragen beziehen sich auf die Funktionsweise der Datensynchronisierung.
 
 
 
+[[how-often-does-synchronization-occur]]
 === Wie oft erfolgt die Synchronisierung?
 
 Der Standardzeitplan ist auf tägliche Synchronisierung eingestellt.  Nach der ersten Synchronisierung können Sie:
@@ -196,12 +215,14 @@ Der Standardzeitplan ist auf tägliche Synchronisierung eingestellt.  Nach der e
 
 
 
+[[what-is-the-minimum-sync-schedule]]
 === Was ist der Mindestsynchronisierungsplan?
 
 Sie können eine Beziehung so planen, dass die Daten alle 1 Minute synchronisiert werden.
 
 
 
+[[does-the-data-broker-group-retry-when-a-file-fails-to-sync-or-does-it-timeout]]
 === Führt die Datenbrokergruppe einen erneuten Versuch aus, wenn die Synchronisierung einer Datei fehlschlägt?  Oder läuft es ab?
 
 Bei einer Datenbrokergruppe kommt es nicht zu einer Zeitüberschreitung, wenn die Übertragung einer einzelnen Datei fehlschlägt.  Stattdessen unternimmt die Datenbrokergruppe drei Neuversuche, bevor sie die Datei überspringt.  Der Wiederholungswert kann in den Einstellungen für eine Synchronisierungsbeziehung konfiguriert werden.
@@ -210,6 +231,7 @@ link:task-managing-relationships.html#change-the-settings-for-a-sync-relationshi
 
 
 
+[[what-if-i-have-a-very-large-dataset]]
 === Was ist, wenn ich einen sehr großen Datensatz habe?
 
 Wenn ein einzelnes Verzeichnis 600.000 Dateien oder mehr enthält,link:task-get-help.html["Kontakt"] damit wir Ihnen bei der Konfiguration der Datenbrokergruppe zur Handhabung der Nutzlast helfen können. Möglicherweise müssen wir der Datenbrokergruppe zusätzlichen Speicher hinzufügen.
@@ -218,12 +240,14 @@ Beachten Sie, dass es keine Begrenzung für die Gesamtzahl der Dateien im Einhä
 
 
 
+[[security]]
 == Sicherheit
 
 Die folgenden Fragen beziehen sich auf die Sicherheit.
 
 
 
+[[is-copy-and-sync-secure]]
 === Ist Kopieren und Synchronisieren sicher?
 
 Ja. Die gesamte Copy- und Sync-Netzwerkkonnektivität erfolgt über https://aws.amazon.com/sqs/["Amazon Simple Queue Service (SQS)"^] .
@@ -241,6 +265,7 @@ Jede dieser Methoden stellt eine sichere Verbindung zwischen Ihren lokalen NAS-S
 
 
 
+[[is-data-encrypted-by-copy-and-sync]]
 === Werden die Daten durch Copy and Sync verschlüsselt?
 
 * Copy and Sync unterstützt die Verschlüsselung von Daten während der Übertragung zwischen Quell- und Ziel-NFS-Servern. link:task-nfs-encryption.html["Mehr erfahren"] .
@@ -254,12 +279,14 @@ Copy and Sync kann SMB-Daten selbst nicht verschlüsseln.
 
 
 
+[[permissions]]
 == Berechtigungen
 
 Die folgenden Fragen beziehen sich auf Datenberechtigungen.
 
 
 
+[[are-smb-data-permissions-synced-to-the-target-location]]
 === Werden SMB-Datenberechtigungen mit dem Zielspeicherort synchronisiert?
 
 Sie können „Kopieren und Synchronisieren“ so einrichten, dass Zugriffskontrolllisten (ACLs) zwischen einer SMB-Quellfreigabe und einer SMB-Zielfreigabe sowie von einer SMB-Quellfreigabe zum Objektspeicher (außer ONTAP S3) erhalten bleiben.
@@ -274,6 +301,7 @@ NOTE: Copy Sync kopiert SMB-ACLs (Berechtigungen), jedoch nicht die Datei- oder 
 
 
 
+[[are-nfs-data-permissions-synced-to-the-target-location]]
 === Werden NFS-Datenberechtigungen mit dem Zielspeicherort synchronisiert?
 
 Copy and Sync kopiert NFS-Berechtigungen automatisch zwischen NFS-Servern wie folgt:
@@ -284,10 +312,12 @@ Copy and Sync kopiert NFS-Berechtigungen automatisch zwischen NFS-Servern wie fo
 
 
 
+[[object-storage-metadata]]
 == Objektspeicher-Metadaten
 
 
 
+[[what-kinds-of-sync-relationships-preserve-object-storage-metadata]]
 === Welche Arten von Synchronisierungsbeziehungen bewahren die Metadaten des Objektspeichers?
 
 „Kopieren und Synchronisieren“ kopiert Objektspeichermetadaten von der Quelle zum Ziel für die folgenden Arten von Synchronisierungsbeziehungen:
@@ -311,24 +341,28 @@ Copy and Sync kopiert NFS-Berechtigungen automatisch zwischen NFS-Servern wie fo
 
 
 
+[[what-kinds-of-metadata-are-replicated-during-syncs-where-nfs-or-smb-are-the-source]]
 === Welche Arten von Metadaten werden bei Synchronisierungen repliziert, bei denen NFS oder SMB die Quelle sind?
 
 Metadaten wie Benutzer-ID, Änderungszeit, Zugriffszeit und GID werden standardmäßig repliziert.  Benutzer können sich für die Replikation von ACLs aus CIFs entscheiden, indem sie diese beim Erstellen einer Synchronisierungsbeziehung als erforderlich markieren.
 
 
 
+[[performance]]
 == Performance
 
 Die folgenden Fragen beziehen sich auf die Kopier- und Synchronisierungsleistung.
 
 
 
+[[what-does-the-progress-indicator-for-a-sync-relationship-represent]]
 === Was stellt die Fortschrittsanzeige für eine Synchronisierungsbeziehung dar?
 
 Die Synchronisierungsbeziehung zeigt den Durchsatz des Netzwerkadapters der Datenbrokergruppe.  Wenn Sie die Synchronisierungsleistung durch die Verwendung mehrerer Datenbroker beschleunigt haben, ist der Durchsatz die Summe des gesamten Datenverkehrs.  Dieser Durchsatz wird alle 20 Sekunden aktualisiert.
 
 
 
+[[im-experiencing-performance-issues-can-we-limit-the-number-of-concurrent-transfers]]
 === Ich habe Leistungsprobleme.  Können wir die Anzahl gleichzeitiger Übertragungen begrenzen?
 
 Wenn Sie über sehr große Dateien (jeweils mehrere TiB) verfügen, kann der Übertragungsvorgang lange dauern und die Leistung kann beeinträchtigt werden.
@@ -337,6 +371,7 @@ Eine Begrenzung der Anzahl gleichzeitiger Übertragungen kann hilfreich sein. li
 
 
 
+[[why-am-i-experiencing-low-performance-with-azure-netapp-files]]
 === Warum ist die Leistung bei Azure NetApp Files gering?
 
 Wenn Sie Daten mit oder von Azure NetApp Files synchronisieren, kann es zu Fehlern und Leistungsproblemen kommen, wenn die Datenträgerdienstebene auf „Standard“ eingestellt ist.
@@ -347,6 +382,7 @@ https://docs.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-ser
 
 
 
+[[how-many-data-brokers-are-required-in-a-group]]
 === Wie viele Datenbroker werden in einer Gruppe benötigt?
 
 Wenn Sie eine neue Beziehung erstellen, beginnen Sie mit einem einzelnen Datenbroker in einer Gruppe (es sei denn, Sie haben einen vorhandenen Datenbroker ausgewählt, der zu einer Beziehung mit beschleunigter Synchronisierung gehört).  In vielen Fällen kann ein einzelner Datenbroker die Leistungsanforderungen für eine Synchronisierungsbeziehung erfüllen.  Wenn dies nicht der Fall ist, können Sie die Synchronisierungsleistung beschleunigen, indem Sie der Gruppe zusätzliche Datenbroker hinzufügen.  Sie sollten jedoch zunächst andere Faktoren prüfen, die die Synchronisierungsleistung beeinträchtigen können.
@@ -359,18 +395,21 @@ Anschließend können Sie die Synchronisierungsleistung beschleunigen, indem Sie
 
 
 
+[[deleting-things]]
 == Dinge löschen
 
 Die folgenden Fragen beziehen sich auf das Löschen von Synchronisierungsbeziehungen und Daten aus Quellen und Zielen.
 
 
 
+[[what-happens-if-i-delete-my-copy-and-sync-relationship]]
 === Was passiert, wenn ich meine Copy-and-Sync-Beziehung lösche?
 
 Durch das Löschen einer Beziehung werden alle zukünftigen Datensynchronisierungen gestoppt und die Zahlung beendet.  Alle mit dem Ziel synchronisierten Daten bleiben unverändert.
 
 
 
+[[what-happens-if-i-delete-something-from-my-source-server-is-it-removed-from-the-target-too]]
 === Was passiert, wenn ich etwas von meinem Quellserver lösche?  Wird es auch vom Ziel entfernt?
 
 Wenn Sie über eine aktive Synchronisierungsbeziehung verfügen, wird das auf dem Quellserver gelöschte Element bei der nächsten Synchronisierung standardmäßig nicht vom Ziel gelöscht.  Es gibt jedoch eine Option in den Synchronisierungseinstellungen für jede Beziehung, mit der Sie festlegen können, dass „Kopieren und Synchronisieren“ Dateien am Zielspeicherort löscht, wenn sie aus der Quelle gelöscht wurden.
@@ -379,24 +418,28 @@ link:task-managing-relationships.html#change-the-settings-for-a-sync-relationshi
 
 
 
+[[what-happens-if-i-delete-something-from-my-target-is-it-removed-from-my-source-too]]
 === Was passiert, wenn ich etwas aus meinem Ziel lösche?  Wird es auch aus meiner Quelle entfernt?
 
 Wenn ein Element aus dem Ziel gelöscht wird, wird es nicht aus der Quelle entfernt.  Die Beziehung ist einseitig – von der Quelle zum Ziel.  Beim nächsten Synchronisierungszyklus vergleicht Copy and Sync die Quelle mit dem Ziel, stellt fest, dass das Element fehlt, und kopiert es erneut von der Quelle zum Ziel.
 
 
 
+[[troubleshooting]]
 == Fehlerbehebung
 
 https://kb.netapp.com/Advice_and_Troubleshooting/Cloud_Services/Cloud_Sync/Cloud_Sync_FAQ:_Support_and_Troubleshooting["NetApp Knowledgebase: Häufig gestellte Fragen zu Kopieren und Synchronisieren: Support und Fehlerbehebung"^]
 
 
 
+[[data-broker-deep-dive]]
 == Ausführliche Informationen zum Datenbroker
 
 Die folgende Frage bezieht sich auf den Datenbroker.
 
 
 
+[[can-you-explain-the-architecture-of-the-data-broker]]
 === Können Sie die Architektur des Datenbrokers erläutern?
 
 Sicher.  Hier die wichtigsten Punkte:

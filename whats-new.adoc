@@ -18,16 +18,19 @@ Erfahren Sie, was es Neues bei NetApp Copy and Sync gibt.
 
 
 
+[[06-october-2025]]
 == 06. Oktober 2025
 
 
 
+[[bluexp-copy-and-sync-is-now-netapp-copy-and-sync]]
 === BlueXP copy and sync heißt jetzt NetApp Copy and Sync
 
 BlueXP copy and sync wurde in NetApp Copy and Sync umbenannt.
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP heißt jetzt NetApp Console
 
 Die NetApp Console basiert auf der verbesserten und neu strukturierten BlueXP -Grundlage und ermöglicht die zentrale Verwaltung von NetApp -Speicher und NetApp Data Services in On-Premises- und Cloud-Umgebungen auf Unternehmensniveau. Sie liefert Einblicke in Echtzeit, schnellere Arbeitsabläufe und eine vereinfachte Verwaltung mit hoher Sicherheit und Konformität.
@@ -36,142 +39,167 @@ Einzelheiten zu den Änderungen finden Sie imlink:https://docs.netapp.com/us-en/
 
 
 
+[[02-february-2025]]
 == 02. Februar 2025
 
 
 
+[[new-os-support-for-data-broker]]
 === Neue Betriebssystemunterstützung für Datenbroker
 
 Der Datenbroker wird jetzt auf Hosts unterstützt, auf denen Red Hat Enterprise 9.4, Ubuntu 23.04 und Ubuntu 24.04 ausgeführt wird.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-linux.html#linux-host-requirements["Linux-Hostanforderungen anzeigen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-linux.html#linux-host-requirements["Linux-Hostanforderungen anzeigen"].
 
 
 
+[[27-october-2024]]
 == 27. Oktober 2024
 
 
 
+[[bug-fixes]]
 === Fehlerbehebungen
 
 Wir haben NetApp Copy and Sync und den Datenbroker aktualisiert, um einige Fehler zu beheben. Die neue Data Broker-Version ist 1.0.56.
 
 
 
+[[16-september-2024]]
 == 16. September 2024
 
 
 
+[[bug-fixes]]
 === Fehlerbehebungen
 
 Wir haben NetApp Copy and Sync und den Datenbroker aktualisiert, um einige Fehler zu beheben. Die neue Data Broker-Version ist 1.0.55.
 
 
 
+[[11-august-2024]]
 == 11. August 2024
 
 
 
+[[bug-fixes]]
 === Fehlerbehebungen
 
 Wir haben NetApp Copy and Sync und den Datenbroker aktualisiert, um einige Fehler zu beheben. Die neue Data Broker-Version ist 1.0.54.
 
 
 
+[[14-july-2024]]
 == 14. Juli 2024
 
 
 
+[[bug-fixes]]
 === Fehlerbehebungen
 
 Wir haben Copy and Sync und den Datenbroker aktualisiert, um einige Fehler zu beheben. Die neue Data Broker-Version ist 1.0.53.
 
 
 
+[[02-june-2024]]
 == 02. Juni 2024
 
 
 
+[[bug-fixes]]
 === Fehlerbehebungen
 
 NetApp Copy and Sync wurde aktualisiert, um einige Fehler zu beheben.  Der Datenbroker wurde ebenfalls aktualisiert, um Sicherheitsupdates anzuwenden. Die neue Data Broker-Version ist 1.0.52.
 
 
 
+[[08-april-2024]]
 == 08. April 2024
 
 
 
+[[support-for-rhel-8-9]]
 === Unterstützung für RHEL 8.9
 
 Der Datenbroker wird jetzt auf Hosts unterstützt, auf denen Red Hat Enterprise Linux 8.9 ausgeführt wird.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-linux.html#linux-host-requirements["Linux-Hostanforderungen anzeigen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-linux.html#linux-host-requirements["Linux-Hostanforderungen anzeigen"].
 
 
 
+[[11-february-2024]]
 == 11. Februar 2024
 
 
 
+[[filter-directories-by-regex]]
 === Verzeichnisse nach regulären Ausdrücken filtern
 
 Benutzer haben jetzt die Möglichkeit, Verzeichnisse mithilfe von regulären Ausdrücken zu filtern.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#create-other-types-of-sync-relationships["Erfahren Sie mehr über die Funktion *Verzeichnisse ausschließen*."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#create-other-types-of-sync-relationships["Erfahren Sie mehr über die Funktion *Verzeichnisse ausschließen*."]
 
 
 
+[[26-november-2023]]
 == 26. November 2023
 
 
 
+[[cold-storage-class-support-for-azure-blob]]
 === Unterstützung der Cold-Storage-Klasse für Azure Blob
 
 Die Azure Blob-Ebene für Cold Storage ist jetzt beim Erstellen einer Synchronisierungsbeziehung verfügbar.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html["Erfahren Sie mehr über das Erstellen einer Synchronisierungsbeziehung."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html["Erfahren Sie mehr über das Erstellen einer Synchronisierungsbeziehung."]
 
 
 
+[[support-for-tel-aviv-region-in-aws-data-brokers]]
 === Unterstützung für die Region Tel Aviv in AWS-Datenbrokern
 
 Tel Aviv ist jetzt eine unterstützte Region beim Erstellen eines Datenbrokers in AWS.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-aws.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in AWS"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-aws.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in AWS"].
 
 
 
+[[update-to-node-version-for-data-brokers]]
 === Update der Knotenversion für Datenbroker
 
 Alle neuen Datenbroker verwenden jetzt die Knotenversion 21.2.0.  Datenbroker, die mit diesem Update nicht kompatibel sind, wie z. B. CentOS 7.0 und Ubuntu Server 18.0, funktionieren nicht mehr mit NetApp Copy and Sync.
 
 
 
+[[03-september-2023]]
 == 03. September 2023
 
 
 
+[[exclude-files-by-regex]]
 === Dateien per regulärem Ausdruck ausschließen
 
 Benutzer haben jetzt die Möglichkeit, Dateien mithilfe von regulären Ausdrücken auszuschließen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#create-other-types-of-sync-relationships["Erfahren Sie mehr über die Funktion *Dateierweiterungen ausschließen*."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#create-other-types-of-sync-relationships["Erfahren Sie mehr über die Funktion *Dateierweiterungen ausschließen*."]
 
 
 
+[[add-s3-keys-when-creating-azure-data-broker]]
 === Fügen Sie beim Erstellen des Azure-Datenbrokers S3-Schlüssel hinzu
 
 Benutzer können jetzt beim Erstellen eines Azure-Datenbrokers AWS S3-Zugriffsschlüssel und geheime Schlüssel hinzufügen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-azure.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in Azure."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-azure.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in Azure."]
 
 
 
+[[06-august-2023]]
 == 06. August 2023
 
 
 
+[[use-existing-azure-security-groups-when-creating-a-data-broker]]
 === Verwenden Sie beim Erstellen eines Datenbrokers vorhandene Azure-Sicherheitsgruppen
 
 Benutzer haben jetzt die Möglichkeit, beim Erstellen eines Datenbrokers vorhandene Azure-Sicherheitsgruppen zu verwenden.
@@ -182,10 +210,11 @@ Das beim Erstellen des Datenbrokers verwendete Dienstkonto muss über die folgen
 * „Microsoft.Network/networkSecurityGroups/read“
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-azure.html["Erfahren Sie mehr über das Erstellen eines Datenbrokers in Azure."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-azure.html["Erfahren Sie mehr über das Erstellen eines Datenbrokers in Azure."]
 
 
 
+[[encrypt-data-when-syncing-to-google-storage]]
 === Daten beim Synchronisieren mit Google Storage verschlüsseln
 
 Benutzer haben jetzt die Möglichkeit, beim Erstellen einer Synchronisierungsbeziehung mit einem Google Storage-Bucket als Ziel einen vom Kunden verwalteten Verschlüsselungsschlüssel anzugeben. Sie können Ihren Schlüssel manuell eingeben oder aus einer Liste Ihrer Schlüssel in einer einzelnen Region auswählen.
@@ -196,96 +225,110 @@ Das beim Erstellen des Datenbrokers verwendete Dienstkonto muss über die folgen
 * cloudkms.keyRings.list
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-requirements.html#google-cloud-storage-bucket-requirements["Erfahren Sie mehr über die Bucket-Anforderungen von Google Cloud Storage."]
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-requirements.html#google-cloud-storage-bucket-requirements["Erfahren Sie mehr über die Bucket-Anforderungen von Google Cloud Storage."]
 
 
 
+[[09-july-2023]]
 == 09. Juli 2023
 
 
 
+[[remove-multiple-sync-relationships-at-once]]
 === Mehrere Synchronisierungsbeziehungen gleichzeitig entfernen
 
 Benutzer können jetzt in der Benutzeroberfläche mehrere Synchronisierungsbeziehungen gleichzeitig löschen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-relationships.html#deleting-relationships["Erfahren Sie mehr über das Löschen von Synchronisierungsbeziehungen."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#deleting-relationships["Weitere Informationen zum Löschen von Synchronisierungsbeziehungen."]
 
 
 
+[[copy-only-acl]]
 === Nur ACL kopieren
 
 Benutzer haben jetzt zusätzliche Optionen zum Kopieren von ACL-Informationen in CIF- und NFS-Beziehungen.  Beim Erstellen oder Verwalten einer Synchronisierungsbeziehung können Sie nur Dateien kopieren, nur ACL-Informationen kopieren oder Dateien und ACL-Informationen kopieren.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-copying-acls.html["Erfahren Sie mehr über das Kopieren von ACLs."]
+https://docs.netapp.com/us-en/data-services-copy-sync/task-copying-acls.html["Erfahren Sie mehr über das Kopieren von ACLs."]
 
 
 
+[[updated-to-node-js-20]]
 === Aktualisiert auf Node.js 20
 
 Copy and Sync wurde auf Node.js 20 aktualisiert.  Alle verfügbaren Datenbroker werden aktualisiert.  Mit diesem Update nicht kompatible Betriebssysteme können nicht installiert werden und bei inkompatiblen vorhandenen Systemen können Leistungsprobleme auftreten.
 
 
 
+[[11-june-2023]]
 == 11. Juni 2023
 
 
 
+[[support-automatic-abort-by-minutes]]
 === Unterstützt automatischen Abbruch nach Minuten
 
 Aktive Synchronisierungen, die nicht abgeschlossen wurden, können jetzt nach fünfzehn Minuten mit der Funktion *Sync-Timeout* abgebrochen werden.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Sync Timeout“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Sync Timeout“"].
 
 
 
+[[copy-access-time-metadata]]
 === Kopieren der Zugriffszeit-Metadaten
 
 In Beziehungen, die ein Dateisystem enthalten, kopiert die Funktion *Kopieren für Objekte* jetzt Metadaten zur Zugriffszeit.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Für Objekte kopieren“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Für Objekte kopieren“"].
 
 
 
+[[08-may-2023]]
 == 08. Mai 2023
 
 
 
+[[hard-link-capabilities]]
 === Hardlink-Funktionen
 
 Benutzer können jetzt Hardlinks für Synchronisierungen mit ungesicherten NFS-zu-NFS-Beziehungen einfügen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Dateitypen“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Dateitypen“"].
 
 
 
+[[ability-to-add-user-certificate-for-data-brokers-in-secure-nfs-relationships]]
 === Möglichkeit zum Hinzufügen von Benutzerzertifikaten für Datenbroker in sicheren NFS-Beziehungen
 
 Benutzer können jetzt beim Erstellen einer sicheren NFS-Beziehung ihr eigenes Zertifikat für den Zieldatenbroker festlegen.  Sie müssen dabei einen Servernamen festlegen und einen privaten Schlüssel und eine Zertifikats-ID angeben.  Diese Funktion ist für alle Datenbroker verfügbar.
 
 
 
+[[extended-exclusion-period-for-recently-modified-files]]
 === Verlängerter Ausschlusszeitraum für kürzlich geänderte Dateien
 
 Benutzer können jetzt Dateien ausschließen, die bis zu 365 Tage vor der geplanten Synchronisierung geändert wurden.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Zuletzt geänderte Dateien“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Zuletzt geänderte Dateien“"].
 
 
 
+[[filter-relationships-in-ui-by-relationship-id]]
 === Filtern Sie Beziehungen in der Benutzeroberfläche nach Beziehungs-ID
 
 Benutzer der RESTful-API können Beziehungen jetzt mithilfe von Beziehungs-IDs filtern.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/api-sync.html["Erfahren Sie mehr über die Verwendung der RESTful API mit NetApp Copy and Sync"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/api-sync.html["Erfahren Sie mehr über die Verwendung der RESTful API mit NetApp Copy and Sync"].
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisse ausschließen“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisse ausschließen“"].
 
 
 
+[[02-april-2023]]
 == 02. April 2023
 
 
 
+[[additional-support-for-azure-data-lake-storage-gen2-relationships]]
 === Zusätzliche Unterstützung für Azure Data Lake Storage Gen2-Beziehungen
 
 Sie können jetzt Synchronisierungsbeziehungen mit Azure Data Lake Storage Gen2 als Quelle und Ziel mit Folgendem erstellen:
@@ -296,34 +339,39 @@ Sie können jetzt Synchronisierungsbeziehungen mit Azure Data Lake Storage Gen2 
 * On-Premises ONTAP
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"].
 
 
 
+[[filter-directories-by-full-path]]
 === Verzeichnisse nach vollständigem Pfad filtern
 
 Zusätzlich zum Herausfiltern von Verzeichnissen nach Namen können Sie Verzeichnisse jetzt auch nach ihrem vollständigen Pfad filtern.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisse ausschließen“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisse ausschließen“"].
 
 
 
+[[07-march-2023]]
 == 07. März 2023
 
 
 
+[[ebs-encryption-for-aws-data-brokers]]
 === EBS-Verschlüsselung für AWS-Datenbroker
 
 Sie können jetzt AWS-Datenbroker-Volumes mit einem KMS-Schlüssel aus Ihrem Konto verschlüsseln.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-aws.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in AWS"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-aws.html#creating-the-data-broker["Erfahren Sie mehr über das Erstellen eines Datenbrokers in AWS"].
 
 
 
+[[05-feb-2023]]
 == 05. Februar 2023
 
 
 
+[[additional-support-for-azure-data-lake-storage-gen2-ontap-s3-storage-and-nfs]]
 === Zusätzliche Unterstützung für Azure Data Lake Storage Gen2, ONTAP S3 Storage und NFS
 
 Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für ONTAP S3 Storage und NFS:
@@ -341,52 +389,59 @@ Cloud Sync bietet außerdem zusätzliche Unterstützung für Azure Data Lake Sto
 * IBM Cloud Object Storage
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"].
 
 
 
+[[upgrade-to-amazon-web-services-data-broker-operating-system]]
 === Upgrade auf das Datenbroker-Betriebssystem von Amazon Web Services
 
 Das Betriebssystem für AWS-Datenbroker wurde auf Amazon Linux 2022 aktualisiert.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-aws.html#details-about-the-data-broker-instance["Erfahren Sie mehr über die Data Broker-Instanz in AWS"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-aws.html#details-about-the-data-broker-instance["Erfahren Sie mehr über die Data Broker-Instanz in AWS"].
 
 
 
+[[03-jan-2023]]
 == 03. Januar 2023
 
 
 
+[[show-data-broker-local-configuration-on-ui]]
 === Lokale Data Broker-Konfiguration auf der Benutzeroberfläche anzeigen
 
 Es gibt jetzt eine Option „Konfiguration anzeigen“, mit der Benutzer die lokale Konfiguration jedes Datenbrokers auf der Benutzeroberfläche anzeigen können.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-data-brokers.html["Weitere Informationen zum Verwalten von Datenbrokergruppen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-data-brokers.html["Weitere Informationen zum Verwalten von Datenbrokergruppen"].
 
 
 
+[[upgrade-to-azure-and-google-cloud-data-broker-operating-system]]
 === Upgrade auf das Azure- und Google Cloud-Datenbroker-Betriebssystem
 
 Das Betriebssystem für Datenbroker in Azure und Google Cloud wurde auf Rocky Linux 9.0 aktualisiert.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-azure.html#details-about-the-data-broker-vm["Erfahren Sie mehr über die Data Broker-Instanz in Azure"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-azure.html#details-about-the-data-broker-vm["Erfahren Sie mehr über die Data Broker-Instanz in Azure"].
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-gcp.html#details-about-the-data-broker-vm-instance["Erfahren Sie mehr über die Data Broker-Instanz in Google Cloud"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-installing-gcp.html#details-about-the-data-broker-vm-instance["Erfahren Sie mehr über die Data Broker-Instanz in Google Cloud"].
 
 
 
+[[11-dec-2022]]
 == 11. Dez. 2022
 
 
 
+[[filter-directories-by-name]]
 === Verzeichnisse nach Namen filtern
 
 Für Synchronisierungsbeziehungen ist jetzt eine neue Einstellung „Verzeichnisnamen ausschließen“ verfügbar.  Benutzer können maximal 15 Verzeichnisnamen aus ihrer Synchronisierung herausfiltern.  Die Verzeichnisse .copy-offload, .snapshot und ~snapshot sind standardmäßig ausgeschlossen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisnamen ausschließen“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Weitere Informationen zur Einstellung „Verzeichnisnamen ausschließen“"].
 
 
 
+[[additional-amazon-s3-and-ontap-s3-storage-support]]
 === Zusätzliche Amazon S3- und ONTAP S3-Speicherunterstützung
 
 Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für AWS S3 und ONTAP S3 Storage:
@@ -395,14 +450,16 @@ Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für AWS
 * ONTAP S3-Speicher zu AWS S3
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Erfahren Sie mehr über unterstützte Synchronisierungsbeziehungen"].
 
 
 
+[[30-oct-2022]]
 == 30. Oktober 2022
 
 
 
+[[continuous-sync-from-microsoft-azure]]
 === Kontinuierliche Synchronisierung von Microsoft Azure
 
 Die Einstellung „Continuous Sync“ wird jetzt von einem Azure-Quellspeicher-Bucket zu einem Cloud-Speicher mithilfe eines Azure-Datenbrokers unterstützt.
@@ -425,14 +482,16 @@ Der Azure-Datenbroker benötigt eine benutzerdefinierte Rolle und die folgenden 
 'Microsoft.EventGrid/eventSubscriptions/write',
 'Microsoft.Storage/storageAccounts/write'
 ----
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"].
 
 
 
+[[04-sept-2022]]
 == 04. September 2022
 
 
 
+[[additional-google-drive-support]]
 === Zusätzliche Google Drive-Unterstützung
 
 * Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für Google Drive:
@@ -443,12 +502,13 @@ https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#
 
 * Sie können auch Berichte für Synchronisierungsbeziehungen erstellen, die Google Drive umfassen.
 +
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-reports.html["Weitere Informationen zu Berichten"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-reports.html["Weitere Informationen zu Berichten"].
 
 
 
 
 
+[[continuous-sync-enhancement]]
 === Verbesserung der kontinuierlichen Synchronisierung
 
 Sie können jetzt die Einstellung „Kontinuierliche Synchronisierung“ für die folgenden Arten von Synchronisierungsbeziehungen aktivieren:
@@ -457,34 +517,38 @@ Sie können jetzt die Einstellung „Kontinuierliche Synchronisierung“ für di
 * Google Cloud Storage zu einem NFS-Server
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"].
 
 
 
+[[email-notifications]]
 === E-Mail-Benachrichtigungen
 
 Sie können jetzt Cloud Sync -Benachrichtigungen per E-Mail erhalten.
 
 Um die Benachrichtigungen per E-Mail zu erhalten, müssen Sie die Einstellung *Benachrichtigungen* für die Synchronisierungsbeziehung aktivieren und dann die Einstellungen für Warnungen und Benachrichtigungen in der NetApp Console konfigurieren.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-relationships.html#setting-up-notifications["Erfahren Sie, wie Sie Benachrichtigungen einrichten"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#setting-up-notifications["Erfahren Sie, wie Sie Benachrichtigungen einrichten"].
 
 
 
+[[31-july-2022]]
 == 31. Juli 2022
 
 
 
+[[google-drive]]
 === Google Drive
 
 Sie können jetzt Daten von einem NFS-Server oder SMB-Server mit Google Drive synchronisieren.  Als Ziele werden sowohl „Mein Laufwerk“ als auch „Gemeinsame Laufwerke“ unterstützt.
 
-Bevor Sie eine Synchronisierungsbeziehung erstellen können, die Google Drive umfasst, müssen Sie ein Dienstkonto einrichten, das über die erforderlichen Berechtigungen und einen privaten Schlüssel verfügt. https://docs.netapp.com/us-en/bluexp-copy-sync/reference-requirements.html#google-drive["Erfahren Sie mehr über die Anforderungen von Google Drive"] .
+Bevor Sie eine Synchronisierungsbeziehung mit Google Drive erstellen können, müssen Sie ein Dienstkonto mit den erforderlichen Berechtigungen und einem privaten Schlüssel einrichten. https://docs.netapp.com/us-en/data-services-copy-sync/reference-requirements.html#google-drive["Erfahren Sie mehr über die Anforderungen von Google Drive"].
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"].
 
 
 
+[[additional-azure-data-lake-support]]
 === Zusätzliche Azure Data Lake-Unterstützung
 
 Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für Azure Data Lake Storage Gen2:
@@ -494,10 +558,11 @@ Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für Azu
 * StorageGRID zu Azure Data Lake Storage Gen2
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"].
 
 
 
+[[new-ways-to-set-up-sync-relationships]]
 === Neue Möglichkeiten zum Einrichten von Synchronisierungsbeziehungen
 
 Wir haben zusätzliche Möglichkeiten hinzugefügt, Synchronisierungsbeziehungen direkt von der Systemseite der NetApp Konsole aus einzurichten.
@@ -508,7 +573,7 @@ Wir haben zusätzliche Möglichkeiten hinzugefügt, Synchronisierungsbeziehungen
 
 Sie können jetzt auf der Seite „Systeme“ eine Synchronisierungsbeziehung einrichten, indem Sie ein System per Drag & Drop auf ein anderes ziehen.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-enable-drag-and-drop.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-drag-and-drop.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 
 
@@ -516,24 +581,27 @@ image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/s
 
 Sie können jetzt eine Synchronisierungsbeziehung für Azure Blob Storage oder für Google Cloud Storage einrichten, indem Sie das System auf der Seite „Systeme“ auswählen und dann im rechten Bereich die Synchronisierungsoption auswählen.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-enable-panel.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-panel.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 
 
+[[03-july-2022]]
 == 03. Juli 2022
 
 
 
+[[support-for-azure-data-lake-storage-gen2]]
 === Unterstützung für Azure Data Lake Storage Gen2
 
 Sie können jetzt Daten von einem NFS-Server oder SMB-Server mit Azure Data Lake Storage Gen2 synchronisieren.
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen, die Azure Data Lake umfasst, müssen Sie Cloud Sync die Verbindungszeichenfolge des Speicherkontos bereitstellen.  Es muss sich um eine reguläre Verbindungszeichenfolge handeln, nicht um eine Shared Access Signature (SAS).
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relationships.html["Liste der unterstützten Synchronisierungsbeziehungen anzeigen"].
 
 
 
+[[continuous-sync-from-google-cloud-storage]]
 === Kontinuierliche Synchronisierung von Google Cloud Storage
 
 Die Einstellung „Continuous Sync“ wird jetzt von einem Quell-Google Cloud Storage-Bucket zu einem Cloud Storage-Ziel unterstützt.
@@ -555,10 +623,11 @@ Das mit Ihrem Datenbroker verknüpfte Dienstkonto benötigt die folgenden Berech
 - pubsub.topics.setIamPolicy
 - storage.buckets.update
 ----
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"].
 
 
 
+[[new-google-cloud-region-support]]
 === Neue Unterstützung für Google Cloud-Regionen
 
 Der Cloud Sync Datenbroker wird jetzt in den folgenden Google Cloud-Regionen unterstützt:
@@ -572,16 +641,19 @@ Der Cloud Sync Datenbroker wird jetzt in den folgenden Google Cloud-Regionen unt
 
 
 
+[[new-google-cloud-machine-type]]
 === Neuer Google Cloud-Maschinentyp
 
 Der Standardmaschinentyp für den Datenbroker in Google Cloud ist jetzt n2-standard-4.
 
 
 
+[[06-june-2022]]
 == 06. Juni 2022
 
 
 
+[[continuous-sync]]
 === Kontinuierliche Synchronisierung
 
 Eine neue Einstellung ermöglicht Ihnen die kontinuierliche Synchronisierung von Änderungen von einem Quell-S3-Bucket mit einem Ziel.
@@ -597,10 +669,11 @@ Beachten Sie, dass die mit Ihrem Datenbroker verknüpfte IAM-Rolle die folgenden
 ----
 Diese Berechtigungen werden automatisch allen neuen Datenbrokern hinzugefügt, die Sie erstellen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-creating-relationships.html#settings["Erfahren Sie mehr über die Einstellung „Kontinuierliche Synchronisierung“"].
 
 
 
+[[show-all-ontap-volumes]]
 === Alle ONTAP -Volumes anzeigen
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen, zeigt Cloud Sync jetzt alle Volumes auf einem Cloud Volumes ONTAP -Quellsystem, einem lokalen ONTAP Cluster oder einem FSx for ONTAP Dateisystem an.
@@ -609,6 +682,7 @@ Bisher zeigte Cloud Sync nur die Volumes an, die dem ausgewählten Protokoll ent
 
 
 
+[[copying-tags-to-azure-blob]]
 === Kopieren von Tags in Azure Blob
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen, bei der Azure Blob das Ziel ist, können Sie mit Cloud Sync jetzt Tags in den Azure Blob-Container kopieren:
@@ -621,32 +695,37 @@ Diese Optionen werden unterstützt, wenn Azure Blob das Ziel ist und die Quelle 
 
 
 
+[[01-may-2022]]
 == 01. Mai 2022
 
 
 
+[[sync-timeout]]
 === Synchronisierungs-Timeout
 
 Für Synchronisierungsbeziehungen ist jetzt eine neue Einstellung *Sync Timeout* verfügbar.  Mit dieser Einstellung können Sie festlegen, ob Cloud Sync eine Datensynchronisierung abbrechen soll, wenn die Synchronisierung nicht innerhalb der angegebenen Anzahl von Stunden oder Tagen abgeschlossen wurde.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["Weitere Informationen zum Ändern der Einstellungen für eine Synchronisierungsbeziehung"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["Weitere Informationen zum Ändern der Einstellungen für eine Synchronisierungsbeziehung"].
 
 
 
+[[notifications]]
 === Benachrichtigungen
 
 Für Synchronisierungsbeziehungen ist jetzt eine neue Einstellung *Benachrichtigungen* verfügbar.  Mit dieser Einstellung können Sie auswählen, ob Sie Cloud Sync -Benachrichtigungen im Benachrichtigungscenter der NetApp Konsole erhalten möchten.  Sie können Benachrichtigungen für erfolgreiche, fehlgeschlagene und abgebrochene Datensynchronisierungen aktivieren.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-notification-center.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-notification-center.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["Weitere Informationen zum Ändern der Einstellungen für eine Synchronisierungsbeziehung"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["Weitere Informationen zum Ändern der Einstellungen für eine Synchronisierungsbeziehung"].
 
 
 
+[[03-april-2022]]
 == 03. April 2022
 
 
 
+[[data-broker-group-enhancements]]
 === Verbesserungen der Datenbrokergruppe
 
 Wir haben mehrere Verbesserungen an Datenbrokergruppen vorgenommen:
@@ -656,68 +735,77 @@ Wir haben mehrere Verbesserungen an Datenbrokergruppen vorgenommen:
 * Abschließend können Sie auch Datenbrokergruppen löschen.
 
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-data-brokers.html["Erfahren Sie, wie Sie Datenbrokergruppen verwalten"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-data-brokers.html["Erfahren Sie, wie Sie Datenbrokergruppen verwalten"].
 
 
 
+[[dashboard-filter]]
 === Dashboard-Filter
 
 Sie können jetzt den Inhalt des Synchronisierungs-Dashboards filtern, um Synchronisierungsbeziehungen mit einem bestimmten Status leichter zu finden.  Sie können beispielsweise nach Synchronisierungsbeziehungen filtern, die den Status „Fehlgeschlagen“ haben.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-sync-filter.png["Ein Screenshot, der die Option „Nach Synchronisierungsstatus filtern“ oben im Dashboard zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-filter.png["Ein Screenshot, der die Option „Nach Synchronisierungsstatus filtern“ oben im Dashboard zeigt."]
 
 
 
+[[03-march-2022]]
 == 03. März 2022
 
 
 
+[[sorting-in-the-dashboard]]
 === Sortierung im Dashboard
 
 Sie sortieren das Dashboard jetzt nach dem Namen der Synchronisierungsbeziehung.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-sync-sort.png["Ein Screenshot, der die im Dashboard verfügbare Option „Nach Namen sortieren“ zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-sort.png["Ein Screenshot, der die im Dashboard verfügbare Option „Nach Namen sortieren“ zeigt."]
 
 
 
+[[enhancement-to-data-sense-integration]]
 === Verbesserung der Data Sense-Integration
 
 In der vorherigen Version haben wir die Cloud Sync Integration mit Cloud Data Sense eingeführt.  In diesem Update haben wir die Integration verbessert, indem wir die Erstellung der Synchronisierungsbeziehung vereinfacht haben.  Nachdem Sie eine Datensynchronisierung von Cloud Data Sense aus gestartet haben, sind alle Quellinformationen in einem einzigen Schritt enthalten und Sie müssen nur einige wichtige Details eingeben.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-sync-data-sense.png["Ein Screenshot, der die Data Sense-Integrationsseite zeigt, die nach dem Starten einer neuen Synchronisierung direkt von Cloud Data Sense angezeigt wird."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-data-sense.png["Ein Screenshot, der die Data Sense-Integrationsseite zeigt, die nach dem Starten einer neuen Synchronisierung direkt von Cloud Data Sense angezeigt wird."]
 
 
 
+[[06-february-2022]]
 == 06. Februar 2022
 
 
 
+[[enhancement-to-data-broker-groups]]
 === Erweiterung der Datenbrokergruppen
 
 Wir haben die Art und Weise geändert, wie Sie mit Datenbrokern interagieren, indem wir die Datenbroker-_Gruppen_ hervorheben.
 
 Wenn Sie beispielsweise eine neue Synchronisierungsbeziehung erstellen, wählen Sie die Datenbroker-_Gruppe_ aus, die mit der Beziehung verwendet werden soll, und nicht einen bestimmten Datenbroker.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-sync-select-data-broker-group.png["Ein Screenshot des Assistenten „Synchronisierungsbeziehung“, der die Auswahl der Datenbrokergruppe zeigt."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-select-data-broker-group.png["Ein Screenshot des Assistenten „Synchronisierungsbeziehung“, der die Auswahl der Datenbrokergruppe zeigt."]
 
 Auf der Registerkarte *Datenbroker verwalten* zeigen wir auch die Anzahl der Synchronisierungsbeziehungen an, die eine Datenbrokergruppe verwaltet.
 
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-copy-sync/main/media/screenshot-sync-group-relationships.png["Ein Screenshot der Seite „Datenbroker verwalten“, der eine Datenbrokergruppe und Details zu dieser Gruppe anzeigt, einschließlich der Anzahl der von ihr verwalteten Beziehungen."]
+image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-group-relationships.png["Ein Screenshot der Seite „Datenbroker verwalten“, der eine Datenbrokergruppe und Details zu dieser Gruppe anzeigt, einschließlich der Anzahl der von ihr verwalteten Beziehungen."]
 
 
 
+[[download-pdf-reports]]
 === PDF-Berichte herunterladen
 
 Sie können jetzt ein PDF eines Berichts herunterladen.
 
-https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-reports.html["Weitere Informationen zu Berichten"] .
+https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-reports.html["Weitere Informationen zu Berichten"].
 
 
 
+[[02-january-2022]]
 == 02. Januar 2022
 
 
 
+[[new-box-sync-relationships]]
 === Neue Box-Synchronisierungsbeziehungen
 
 Es werden zwei neue Synchronisierungsbeziehungen unterstützt:
@@ -730,6 +818,7 @@ link:reference-supported-relationships.html["Liste der unterstützten Synchronis
 
 
 
+[[relationship-names]]
 === Beziehungsnamen
 
 Sie können jetzt jeder Ihrer Synchronisierungsbeziehungen einen aussagekräftigen Namen geben, um den Zweck jeder Beziehung leichter zu erkennen.  Sie können den Namen beim Erstellen der Beziehung und jederzeit danach hinzufügen.
@@ -738,6 +827,7 @@ image:screenshot-sync-relationship-edit-name.png["Ein Screenshot einer Synchroni
 
 
 
+[[s3-private-links]]
 === Private S3-Links
 
 Wenn Sie Daten mit oder von Amazon S3 synchronisieren, können Sie wählen, ob Sie einen privaten S3-Link verwenden möchten.  Wenn der Datenbroker Daten von der Quelle zum Ziel kopiert, geschieht dies über die private Verbindung.
@@ -752,24 +842,28 @@ Diese Berechtigung wird automatisch allen neuen Datenbrokern hinzugefügt, die S
 
 
 
+[[glacier-instant-retrieval]]
 === Sofortiger Gletscherabruf
 
 Sie können jetzt die Speicherklasse _Glacier Instant Retrieval_ auswählen, wenn Amazon S3 das Ziel in einer Synchronisierungsbeziehung ist.
 
 
 
+[[acls-from-object-storage-to-smb-shares]]
 === ACLs vom Objektspeicher zu SMB-Freigaben
 
 Cloud Sync unterstützt jetzt das Kopieren von ACLs vom Objektspeicher in SMB-Freigaben.  Bisher haben wir nur das Kopieren von ACLs von einer SMB-Freigabe in den Objektspeicher unterstützt.
 
 
 
+[[sftp-to-s3]]
 === SFTP zu S3
 
 Das Erstellen einer Synchronisierungsbeziehung von SFTP zu Amazon S3 wird jetzt in der Benutzeroberfläche unterstützt.  Diese Synchronisierungsbeziehung wurde zuvor nur mit der API unterstützt.
 
 
 
+[[table-view-enhancement]]
 === Verbesserung der Tabellenansicht
 
 Wir haben die Tabellenansicht im Dashboard für eine einfachere Verwendung neu gestaltet.  Wenn Sie *Weitere Informationen* auswählen, filtert Cloud Sync das Dashboard, um Ihnen weitere Informationen zu dieser bestimmten Beziehung anzuzeigen.
@@ -778,16 +872,19 @@ image:screenshot-sync-table.png["Ein Screenshot der Tabellenansicht im Dashboard
 
 
 
+[[support-for-jarkarta-region]]
 === Unterstützung für die Region Jarkarta
 
 Cloud Sync unterstützt jetzt die Bereitstellung des Datenbrokers in der AWS-Region Asien-Pazifik (Jakarta).
 
 
 
+[[28-november-2021]]
 == 28. November 2021
 
 
 
+[[acls-from-smb-to-object-storage]]
 === ACLs von SMB zum Objektspeicher
 
 Cloud Sync kann jetzt Zugriffskontrolllisten (ACLs) kopieren, wenn eine Synchronisierungsbeziehung von einer Quell-SMB-Freigabe zum Objektspeicher eingerichtet wird (außer ONTAP S3).
@@ -798,6 +895,7 @@ link:task-copying-acls.html["Erfahren Sie, wie Sie ACLs von einer SMB-Freigabe k
 
 
 
+[[update-licenses]]
 === Lizenzen aktualisieren
 
 Sie können jetzt Cloud Sync -Lizenzen aktualisieren, die Sie verlängert haben.
@@ -808,6 +906,7 @@ link:task-licensing.html["Erfahren Sie, wie Sie eine Lizenz aktualisieren"] .
 
 
 
+[[update-box-credentials]]
 === Box-Anmeldeinformationen aktualisieren
 
 Sie können jetzt die Box-Anmeldeinformationen für eine bestehende Synchronisierungsbeziehung aktualisieren.
@@ -816,10 +915,12 @@ link:task-managing-relationships.html["Erfahren Sie, wie Sie Anmeldeinformatione
 
 
 
+[[31-october-2021]]
 == 31. Oktober 2021
 
 
 
+[[box-support]]
 === Box-Unterstützung
 
 Box-Unterstützung ist jetzt als Vorschau in der Cloud Sync Benutzeroberfläche verfügbar.
@@ -828,6 +929,7 @@ Box kann in mehreren Arten von Synchronisierungsbeziehungen die Quelle oder das 
 
 
 
+[[date-created-setting]]
 === Einstellung „Erstellungsdatum“
 
 Wenn ein SMB-Server die Quelle ist, können Sie mit einer neuen Synchronisierungsbeziehungseinstellung namens „Erstellungsdatum“ Dateien synchronisieren, die nach einem bestimmten Datum, vor einem bestimmten Datum oder innerhalb eines bestimmten Zeitraums erstellt wurden.
@@ -836,10 +938,12 @@ link:task-managing-relationships.html["Erfahren Sie mehr über die Cloud Sync -E
 
 
 
+[[04-october-2021]]
 == 04. Oktober 2021
 
 
 
+[[additional-box-support]]
 === Zusätzliche Box-Unterstützung
 
 Cloud Sync unterstützt jetzt zusätzliche Synchronisierungsbeziehungen für https://www.box.com/home["Kasten"^] bei Verwendung der Cloud Sync API:
@@ -855,31 +959,36 @@ link:api-sync.html["Erfahren Sie, wie Sie mithilfe der API eine Synchronisierung
 
 
 
+[[reports-for-sftp-paths]]
 === Berichte für SFTP-Pfade
 
 Sie können jetztlink:task-managing-reports.html["Erstellen eines Berichts"] für SFTP-Pfade.
 
 
 
+[[02-september-2021]]
 == 02. September 2021
 
 
 
+[[support-for-fsx-for-ontap]]
 === Unterstützung für FSx für ONTAP
 
 Sie können jetzt Daten mit einem Amazon FSx for ONTAP -Dateisystem synchronisieren oder von diesem empfangen.
 
-* https://docs.netapp.com/us-en/bluexp-fsx-ontap/start/concept-fsx-aws.html["Erfahren Sie mehr über Amazon FSx für ONTAP"^]
+* https://docs.netapp.com/us-en/storage-management-fsx-ontap/start/concept-fsx-aws.html["Erfahren Sie mehr über Amazon FSx für ONTAP"^]
 * link:reference-requirements.html["Anzeigen unterstützter Synchronisierungsbeziehungen"]
 * link:task-creating-relationships.html["Erfahren Sie, wie Sie eine Synchronisierungsbeziehung für Amazon FSx for ONTAP erstellen"]
 
 
 
 
+[[01-august-2021]]
 == 01. August 2021
 
 
 
+[[update-credentials]]
 === Anmeldeinformationen aktualisieren
 
 Mit Cloud Sync können Sie jetzt den Datenbroker mit den neuesten Anmeldeinformationen der Quelle oder des Ziels in einer bestehenden Synchronisierungsbeziehung aktualisieren.
@@ -890,6 +999,7 @@ image:screenshot_sync_update_credentials.png["Ein Screenshot, der die Option „
 
 
 
+[[tags-for-object-storage-targets]]
 === Tags für Objektspeicherziele
 
 Beim Erstellen einer Synchronisierungsbeziehung können Sie jetzt Tags zum Objektspeicherziel in einer Synchronisierungsbeziehung hinzufügen.
@@ -900,6 +1010,7 @@ image:screenshot_sync_tags.png["Ein Screenshot, der die Seite im Systemassistent
 
 
 
+[[support-for-box]]
 === Support für Box
 
 Cloud Sync unterstützt jetzt https://www.box.com/home["Kasten"^] als Quelle in einer Synchronisierungsbeziehung zu Amazon S3, StorageGRID und IBM Cloud Object Storage bei Verwendung der Cloud Sync -API.
@@ -908,6 +1019,7 @@ link:api-sync.html["Erfahren Sie, wie Sie mithilfe der API eine Synchronisierung
 
 
 
+[[public-ip-for-data-broker-in-google-cloud]]
 === Öffentliche IP für Datenbroker in Google Cloud
 
 Wenn Sie einen Datenbroker in Google Cloud bereitstellen, können Sie jetzt auswählen, ob Sie eine öffentliche IP-Adresse für die VM-Instanz aktivieren oder deaktivieren möchten.
@@ -916,16 +1028,19 @@ link:task-installing-gcp.html["Erfahren Sie, wie Sie einen Datenbroker in Google
 
 
 
+[[dual-protocol-volume-for-azure-netapp-files]]
 === Dualprotokoll-Volume für Azure NetApp Files
 
 Wenn Sie das Quell- oder Zielvolume für Azure NetApp Files auswählen, zeigt Cloud Sync jetzt ein Dualprotokollvolume an, unabhängig davon, welches Protokoll Sie für die Synchronisierungsbeziehung ausgewählt haben.
 
 
 
+[[07-july-2021]]
 == 07. Juli 2021
 
 
 
+[[ontap-s3-storage-and-google-cloud-storage]]
 === ONTAP S3 Storage und Google Cloud Storage
 
 Cloud Sync unterstützt jetzt Synchronisierungsbeziehungen zwischen ONTAP S3 Storage und einem Google Cloud Storage-Bucket über die Benutzeroberfläche.
@@ -934,6 +1049,7 @@ link:reference-supported-relationships.html["Liste der unterstützten Synchronis
 
 
 
+[[object-metadata-tags]]
 === Objektmetadaten-Tags
 
 Cloud Sync kann jetzt Objektmetadaten und Tags zwischen objektbasiertem Speicher kopieren, wenn Sie eine Synchronisierungsbeziehung erstellen und eine Einstellung aktivieren.
@@ -942,6 +1058,7 @@ link:task-creating-relationships.html#settings["Weitere Informationen zur Einste
 
 
 
+[[support-for-hashicorp-vaults]]
 === Unterstützung für HashiCorp Vaults
 
 Sie können den Datenbroker jetzt so einrichten, dass er auf Anmeldeinformationen aus einem externen HashiCorp Vault zugreift, indem Sie sich mit einem Google Cloud-Dienstkonto authentifizieren.
@@ -950,6 +1067,7 @@ link:task-external-vault.html["Erfahren Sie mehr über die Verwendung eines Hash
 
 
 
+[[define-tags-or-metadata-for-s3-bucket]]
 === Definieren Sie Tags oder Metadaten für den S3-Bucket
 
 Beim Einrichten einer Synchronisierungsbeziehung zu einem Amazon S3-Bucket können Sie mit dem Synchronisierungsbeziehungsassistenten jetzt die Tags oder Metadaten definieren, die Sie auf den Objekten im Ziel-S3-Bucket speichern möchten.
@@ -958,10 +1076,12 @@ Die Tagging-Option war zuvor Teil der Einstellungen der Synchronisierungsbeziehu
 
 
 
+[[07-june-2021]]
 == 07. Juni 2021
 
 
 
+[[storage-classes-in-google-cloud]]
 === Speicherklassen in Google Cloud
 
 Wenn ein Google Cloud Storage-Bucket das Ziel einer Synchronisierungsbeziehung ist, können Sie jetzt die Speicherklasse auswählen, die Sie verwenden möchten.  Cloud Sync unterstützt die folgenden Speicherklassen:
@@ -974,10 +1094,12 @@ Wenn ein Google Cloud Storage-Bucket das Ziel einer Synchronisierungsbeziehung i
 
 
 
+[[02-may-2021]]
 == 02. Mai 2021
 
 
 
+[[errors-in-reports]]
 === Fehler in Berichten
 
 Sie können nun die in Berichten gefundenen Fehler anzeigen und den letzten Bericht oder alle Berichte löschen.
@@ -986,6 +1108,7 @@ link:task-managing-reports.html["Erfahren Sie mehr über das Erstellen und Anzei
 
 
 
+[[compare-attributes]]
 === Attribute vergleichen
 
 Für jede Synchronisierungsbeziehung ist jetzt eine neue Einstellung „Vergleichen nach“ verfügbar.
@@ -996,10 +1119,12 @@ link:task-managing-relationships.html#change-the-settings-for-a-sync-relationshi
 
 
 
+[[11-apr-2021]]
 == 11. April 2021
 
 
 
+[[standalone-cloud-sync-service-is-retired]]
 === Der eigenständige Cloud Sync -Dienst wurde eingestellt
 
 Der eigenständige Cloud Sync -Dienst wurde eingestellt.  Sie sollten jetzt direkt von der NetApp Console aus auf Cloud Sync zugreifen, wo alle gleichen Features und Funktionen verfügbar sind.
@@ -1008,6 +1133,7 @@ Nach der Anmeldung an der NetApp Console können Sie oben auf die Registerkarte 
 
 
 
+[[google-cloud-buckets-in-different-projects]]
 === Google Cloud-Buckets in verschiedenen Projekten
 
 Beim Einrichten einer Synchronisierungsbeziehung können Sie aus Google Cloud-Buckets in verschiedenen Projekten auswählen, wenn Sie dem Dienstkonto des Datenbrokers die erforderlichen Berechtigungen erteilen.
@@ -1016,12 +1142,14 @@ link:task-installing-gcp.html["Erfahren Sie, wie Sie das Dienstkonto einrichten"
 
 
 
+[[metadata-between-google-cloud-storage-and-s3]]
 === Metadaten zwischen Google Cloud Storage und S3
 
 Cloud Sync kopiert jetzt Metadaten zwischen Google Cloud Storage und S3-Anbietern (AWS S3, StorageGRID und IBM Cloud Object Storage).
 
 
 
+[[restart-data-brokers]]
 === Datenbroker neu starten
 
 Sie können jetzt einen Datenbroker von Cloud Sync aus neu starten.
@@ -1030,6 +1158,7 @@ image:screenshot_sync_restart_data_broker.gif["Ein Screenshot, der die Aktion �
 
 
 
+[[message-when-not-running-the-latest-release]]
 === Meldung, wenn die neueste Version nicht ausgeführt wird
 
 Cloud Sync erkennt jetzt, wenn ein Datenbroker nicht die neueste Softwareversion ausführt.  Mithilfe dieser Nachricht können Sie sicherstellen, dass Sie die neuesten Features und Funktionen erhalten.

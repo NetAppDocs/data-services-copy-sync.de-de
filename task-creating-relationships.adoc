@@ -20,6 +20,7 @@ Bevor Sie bestimmte Arten von Synchronisierungsbeziehungen erstellen können, m�
 
 
 
+[[create-sync-relationships-for-specific-types-of-systems]]
 == Erstellen Sie Synchronisierungsbeziehungen für bestimmte Systemtypen
 
 Wenn Sie Synchronisierungsbeziehungen für eines der folgenden Elemente erstellen möchten, müssen Sie zuerst das System erstellen oder ermitteln:
@@ -34,13 +35,13 @@ Wenn Sie Synchronisierungsbeziehungen für eines der folgenden Elemente erstelle
 . link:task-login-copyandsync.html["Bei Copy and Sync anmelden"] .
 . Erstellen oder entdecken Sie das System.
 +
-** https://docs.netapp.com/us-en/bluexp-fsx-ontap/start/task-getting-started-fsx.html["Erstellen Sie ein Amazon FSx für ONTAP -System"^]
-** https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-quick-start.html["Einrichten und Ermitteln von Azure NetApp Files"^]
-** https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-deploying-otc-aws.html["Starten von Cloud Volumes ONTAP in AWS"^]
-** https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-deploying-otc-azure.html["Starten von Cloud Volumes ONTAP in Azure"^]
-** https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-deploying-gcp.html["Starten von Cloud Volumes ONTAP in Google Cloud"^]
-** https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-adding-systems.html["Hinzufügen vorhandener Cloud Volumes ONTAP -Systeme"^]
-** https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["Erkennen von ONTAP Clustern"^]
+** https://docs.netapp.com/us-en/storage-management-fsx-ontap/start/task-getting-started-fsx.html["Erstellen Sie ein Amazon FSx für ONTAP -System"^]
+** https://docs.netapp.com/us-en/storage-management-azure-netapp-files/task-quick-start.html["Einrichten und Ermitteln von Azure NetApp Files"^]
+** https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-deploying-otc-aws.html["Starten von Cloud Volumes ONTAP in AWS"^]
+** https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-deploying-otc-azure.html["Starten von Cloud Volumes ONTAP in Azure"^]
+** https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-deploying-gcp.html["Starten von Cloud Volumes ONTAP in Google Cloud"^]
+** https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-adding-systems.html["Hinzufügen vorhandener Cloud Volumes ONTAP -Systeme"^]
+** https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-ontap.html["Erkennen von ONTAP Clustern"^]
 
 
 . Wählen Sie *Systemseite*.
@@ -54,6 +55,7 @@ image:screenshot_sync_we.gif["Ein Screenshot, der die im Synchronisierungsmenü 
 
 
 
+[[create-other-types-of-sync-relationships]]
 == Erstellen anderer Arten von Synchronisierungsbeziehungen
 
 Verwenden Sie diese Schritte, um Daten mit einem anderen unterstützten Speichertyp als Amazon FSx for ONTAP, Azure NetApp Files, Cloud Volumes ONTAP oder lokalen ONTAP Clustern zu synchronisieren oder von diesem zu übertragen.  Die folgenden Schritte stellen ein Beispiel dar, das zeigt, wie eine Synchronisierungsbeziehung von einem NFS-Server zu einem S3-Bucket eingerichtet wird.
@@ -247,10 +249,11 @@ TIP: Dieselbe Funktion ist beim Synchronisieren von Daten mit StorageGRID und IB
 
 *Ergebnis*
 
-„Kopieren und Synchronisieren“ startet die Synchronisierung der Daten zwischen Quelle und Ziel.  Es stehen Synchronisierungsstatistiken zur Verfügung, die Aufschluss darüber geben, wie lange die Synchronisierung gedauert hat, ob sie angehalten wurde und wie viele Dateien kopiert, gescannt oder gelöscht wurden.  Sie können dann Ihre https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-relationships.html["Synchronisierungsbeziehungen"] , https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-data-brokers.html["Verwalten Sie Ihre Datenbroker"] , oder https://docs.netapp.com/us-en/bluexp-copy-sync/task-managing-reports.html#creating-reports["Erstellen Sie Berichte zur Optimierung Ihrer Leistung und Konfiguration"] .
+Copy and Sync startet die Synchronisierung der Daten zwischen Quelle und Ziel. Sync-Statistiken darüber, wie lange die Synchronisierung gedauert hat, ob sie angehalten wurde und wie viele Dateien kopiert, gescannt oder gelöscht wurden, sind verfügbar. Anschließend können Sie Ihre link:task-managing-relationships.html["Synchronisierungsbeziehungen"], link:task-managing-data-brokers.html["Verwalten Sie Ihre Datenbroker"] oder link:task-managing-reports.html#creating-reports["Erstellen Sie Berichte zur Optimierung Ihrer Leistung und Konfiguration"] verwalten.
 
 
 
+[[create-sync-relationships-from-netapp-data-classification]]
 == Erstellen Sie Synchronisierungsbeziehungen aus der NetApp Data Classification
 
 Copy and Sync ist in die NetApp Data Classification integriert.  Innerhalb von NetApp Data Classification können Sie die Quelldateien auswählen, die Sie mithilfe von „Kopieren und Synchronisieren“ mit einem Zielspeicherort synchronisieren möchten.
@@ -259,4 +262,4 @@ Nachdem Sie eine Datensynchronisierung von NetApp Data Classification initiiert 
 
 image:screenshot-sync-data-sense.png["Ein Screenshot, der die Seite „NetApp Data Classification Integration“ zeigt, die nach dem Starten einer neuen Synchronisierung direkt von NetApp Data Classification angezeigt wird."]
 
-https://docs.netapp.com/us-en/bluexp-classification/task-managing-highlights.html#copying-and-synchronizing-source-files-to-a-target-system["Erfahren Sie, wie Sie eine Synchronisierungsbeziehung von NetApp Data Classification starten"^] .
+https://docs.netapp.com/us-en/data-services-data-classification/concept-classification.html["Erfahren Sie, wie Sie eine Synchronisierungsbeziehung von NetApp Data Classification starten"^].

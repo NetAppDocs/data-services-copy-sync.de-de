@@ -18,6 +18,7 @@ NetApp Copy and Sync bietet eine einfache, sichere und automatisierte Möglichke
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 Auf NetApp Copy and Sync kann über die NetApp Console zugegriffen werden.
@@ -26,10 +27,11 @@ Die NetApp Console ermöglicht eine zentrale Verwaltung von NetApp -Speicher- un
 
 Sie benötigen weder eine Lizenz noch ein Abonnement, um die NetApp Console zu verwenden. Es fallen nur dann Kosten an, wenn Sie Konsolenagenten in Ihrer Cloud bereitstellen müssen, um die Konnektivität zu Ihren Speichersystemen oder NetApp -Datendiensten sicherzustellen. Einige NetApp -Datendienste, auf die über die Konsole zugegriffen werden kann, sind jedoch lizenz- oder abonnementbasiert.
 
-Erfahren Sie mehr über die https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetApp Console"] .
+Erfahren Sie mehr über das  https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["NetApp Console"].
 
 
 
+[[how-netapp-copy-and-sync-works]]
 == So funktioniert NetApp Copy and Sync
 
 NetApp Copy and Sync ist eine Software-as-a-Service (SaaS)-Plattform, die aus einer Datenbrokergruppe, einer über die NetApp Console verfügbaren Cloud-basierten Schnittstelle sowie einer Quelle und einem Ziel besteht.
@@ -44,6 +46,7 @@ Nach dem ersten Kopieren synchronisiert Copy and Sync alle geänderten Daten bas
 
 
 
+[[supported-storage-types]]
 == Unterstützte Speichertypen
 
 Copy and Sync unterstützt die folgenden Speichertypen:
@@ -71,6 +74,7 @@ link:reference-supported-relationships.html["Anzeigen der unterstützten Synchro
 
 
 
+[[costs]]
 == Kosten
 
 Mit der Verwendung von Copy and Sync sind zwei Arten von Kosten verbunden: Ressourcengebühren und Servicegebühren.

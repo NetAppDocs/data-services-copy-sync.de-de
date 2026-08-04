@@ -18,6 +18,7 @@ summary: Überprüfen Sie, ob Ihre Quelle und Ziele die folgenden Anforderungen 
 
 
 
+[[networking]]
 == Vernetzung
 
 * Quelle und Ziel müssen über eine Netzwerkverbindung zur Datenbrokergruppe verfügen.
@@ -29,12 +30,14 @@ Wenn sich beispielsweise ein NFS-Server in Ihrem Rechenzentrum befindet und ein 
 
 
 
+[[target-directory]]
 == Zielverzeichnis
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen, können Sie mit „Kopieren und Synchronisieren“ ein vorhandenes Zielverzeichnis auswählen und dann optional einen neuen Ordner in diesem Verzeichnis erstellen.  Stellen Sie daher sicher, dass Ihr bevorzugtes Zielverzeichnis bereits vorhanden ist.
 
 
 
+[[permissions-to-read-directories]]
 == Berechtigungen zum Lesen von Verzeichnissen
 
 Um jedes Verzeichnis oder jeden Ordner in einer Quelle oder einem Ziel anzuzeigen, benötigt Copy and Sync Leseberechtigungen für das Verzeichnis oder den Ordner.
@@ -59,12 +62,14 @@ NOTE: Beim Kopieren von SMB-Daten in Cloud Volumes ONTAP mit Copy and Sync werde
 
 
 
+[[s3amazon-s3-bucket-requirements]]
 == [[s3]]Anforderungen für Amazon S3-Buckets
 
 Stellen Sie sicher, dass Ihr Amazon S3-Bucket die folgenden Anforderungen erfüllt.
 
 
 
+[[supported-data-broker-locations-for-amazon-s3]]
 === Unterstützte Datenbroker-Standorte für Amazon S3
 
 Für Synchronisierungsbeziehungen, die S3-Speicher umfassen, ist ein in AWS oder bei Ihnen vor Ort bereitgestellter Datenbroker erforderlich.  In beiden Fällen fordert Copy and Sync Sie während der Installation auf, den Datenbroker mit einem AWS-Konto zu verknüpfen.
@@ -75,12 +80,14 @@ Für Synchronisierungsbeziehungen, die S3-Speicher umfassen, ist ein in AWS oder
 
 
 
+[[supported-aws-regions]]
 === Unterstützte AWS-Regionen
 
 Alle Regionen außer China werden unterstützt.
 
 
 
+[[permissions-required-for-s3-buckets-in-other-aws-accounts]]
 === Erforderliche Berechtigungen für S3-Buckets in anderen AWS-Konten
 
 Beim Einrichten einer Synchronisierungsbeziehung können Sie einen S3-Bucket angeben, der sich in einem AWS-Konto befindet, das keinem Datenbroker zugeordnet ist.
@@ -106,24 +113,28 @@ image:screenshot_iam_role_arn.gif["Ein Screenshot der AWS IAM-Konsole, der eine 
 
 
 
+[[blobazure-blob-storage-requirements]]
 == [[blob]]Anforderungen für Azure Blob-Speicher
 
 Stellen Sie sicher, dass Ihr Azure Blob-Speicher die folgenden Anforderungen erfüllt.
 
 
 
+[[supported-data-broker-locations-for-azure-blob]]
 === Unterstützte Datenbrokerstandorte für Azure Blob
 
 Ein Datenbroker kann sich an jedem beliebigen Ort befinden, wenn eine Synchronisierungsbeziehung Azure Blob Storage umfasst.
 
 
 
+[[supported-azure-regions]]
 === Unterstützte Azure-Regionen
 
 Alle Regionen außer China, US-Regierung und US-Verteidigungsministerium werden unterstützt.
 
 
 
+[[connection-string-for-relationships-that-include-azure-blob-and-nfssmb]]
 === Verbindungszeichenfolge für Beziehungen, die Azure Blob und NFS/SMB umfassen
 
 Wenn Sie eine Synchronisierungsbeziehung zwischen einem Azure Blob-Container und einem NFS- oder SMB-Server erstellen, müssen Sie „Copy and Sync“ mit der Verbindungszeichenfolge des Speicherkontos bereitstellen:
@@ -145,12 +156,14 @@ NOTE: Wenn Sie eine Continuous Sync-Beziehung implementieren möchten, die einen
 
 
 
+[[azure-data-lake-storage-gen2]]
 == Azure Data Lake Storage Gen2
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen, die Azure Data Lake umfasst, müssen Sie „Kopieren und Synchronisieren“ mit der Verbindungszeichenfolge des Speicherkontos bereitstellen.  Es muss sich um eine reguläre Verbindungszeichenfolge handeln, nicht um eine Shared Access Signature (SAS).
 
 
 
+[[azure-netapp-files-requirement]]
 == Azure NetApp Files Anforderung
 
 Verwenden Sie die Serviceebene „Premium“ oder „Ultra“, wenn Sie Daten mit oder von Azure NetApp Files synchronisieren.  Wenn die Datenträgerdienstebene auf „Standard“ eingestellt ist, können Fehler und Leistungsprobleme auftreten.
@@ -162,6 +175,7 @@ https://docs.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-ser
 
 
 
+[[box-requirements]]
 == Boxanforderungen
 
 * Um eine Synchronisierungsbeziehung zu erstellen, die Box einschließt, müssen Sie die folgenden Anmeldeinformationen angeben:
@@ -189,12 +203,14 @@ link:task-managing-data-brokers.html#set-up-a-unified-configuration["Erfahren Si
 
 
 
+[[googlegoogle-cloud-storage-bucket-requirements]]
 == [[google]]Anforderungen an den Google Cloud Storage-Bucket
 
 Stellen Sie sicher, dass Ihr Google Cloud Storage-Bucket die folgenden Anforderungen erfüllt.
 
 
 
+[[supported-data-broker-locations-for-google-cloud-storage]]
 === Unterstützte Datenbroker-Standorte für Google Cloud Storage
 
 Für Synchronisierungsbeziehungen, die Google Cloud Storage umfassen, ist ein in Google Cloud oder bei Ihnen vor Ort bereitgestellter Datenbroker erforderlich.  Copy and Sync führt Sie durch den Installationsprozess des Datenbrokers, wenn Sie eine Synchronisierungsbeziehung erstellen.
@@ -205,32 +221,37 @@ Für Synchronisierungsbeziehungen, die Google Cloud Storage umfassen, ist ein in
 
 
 
+[[supported-google-cloud-regions]]
 === Unterstützte Google Cloud-Regionen
 
 Alle Regionen werden unterstützt.
 
 
 
+[[permissions-for-buckets-in-other-google-cloud-projects]]
 === Berechtigungen für Buckets in anderen Google Cloud-Projekten
 
 Beim Einrichten einer Synchronisierungsbeziehung können Sie aus Google Cloud-Buckets in verschiedenen Projekten auswählen, wenn Sie dem Dienstkonto des Datenbrokers die erforderlichen Berechtigungen erteilen. link:task-installing-gcp.html["Erfahren Sie, wie Sie das Dienstkonto einrichten"] .
 
 
 
+[[permissions-for-a-snapmirror-destination]]
 === Berechtigungen für ein SnapMirror -Ziel
 
 Wenn die Quelle für eine Synchronisierungsbeziehung ein SnapMirror -Ziel ist (das schreibgeschützt ist), reichen die Berechtigungen „Lesen/Auflisten“ aus, um Daten von der Quelle mit einem Ziel zu synchronisieren.
 
 
 
+[[encrypting-a-google-cloud-bucket]]
 === Verschlüsseln eines Google Cloud-Buckets
 
 Sie können einen Ziel-Google Cloud-Bucket mit einem vom Kunden verwalteten KMS-Schlüssel oder dem standardmäßigen, von Google verwalteten Schlüssel verschlüsseln.  Wenn dem Bucket bereits eine KMS-Verschlüsselung hinzugefügt wurde, wird die standardmäßige, von Google verwaltete Verschlüsselung überschrieben.
 
-Um einen vom Kunden verwalteten KMS-Schlüssel hinzuzufügen, müssen Sie einen Datenbroker mit dem https://docs.netapp.com/us-en/bluexp-copy-sync/task-installing-gcp.html#permissions-required-for-the-service-account["korrekte Berechtigungen"] , und der Schlüssel muss sich in derselben Region wie der Bucket befinden.
+Um einen vom Kunden verwalteten KMS-Schlüssel hinzuzufügen, wird ein Datenbroker mit der link:task-installing-gcp.html#permissions-required-for-the-service-account["korrekte Berechtigungen"] benötigt, und der Schlüssel muss sich in derselben Region wie der Bucket befinden.
 
 
 
+[[google-drive]]
 == Google Drive
 
 Wenn Sie eine Synchronisierungsbeziehung einrichten, die Google Drive umfasst, müssen Sie Folgendes angeben:
@@ -254,6 +275,7 @@ Wenn Sie das Feld „OAuth-Bereiche“ bearbeiten, geben Sie die folgenden Berei
 
 
 
+[[nfs-server-requirements]]
 == NFS-Serveranforderungen
 
 * Der NFS-Server kann ein NetApp -System oder ein Nicht- NetApp -System sein.
@@ -277,12 +299,14 @@ NOTE: Die Standardeinstellung für Showmount ist ab ONTAP 9.2 _aktiviert_.
 
 
 
+[[ontap-requirements]]
 == ONTAP Anforderungen
 
 Wenn die Synchronisierungsbeziehung Cloud Volumes ONTAP oder einen lokalen ONTAP Cluster umfasst und Sie NFSv4 oder höher ausgewählt haben, müssen Sie NFSv4-ACLs auf dem ONTAP System aktivieren.  Dies ist zum Kopieren der ACLs erforderlich.
 
 
 
+[[ontap-s3-storage-requirements]]
 == ONTAP S3 Speicheranforderungen
 
 Wenn Sie eine Synchronisierungsbeziehung einrichten, die Folgendes umfasst: https://docs.netapp.com/us-en/ontap/object-storage-management/index.html["ONTAP S3 Speicher"^] müssen Sie Folgendes angeben:
@@ -293,6 +317,7 @@ Wenn Sie eine Synchronisierungsbeziehung einrichten, die Folgendes umfasst: http
 
 
 
+[[smb-server-requirements]]
 == SMB-Serveranforderungen
 
 * Der SMB-Server kann ein NetApp -System oder ein Nicht- NetApp -System sein.
@@ -321,12 +346,14 @@ Wenn Sie diese Berechtigung nicht erteilen, verfügt der Datenbroker möglicherw
 
 
 
+[[smb-limitation-for-hidden-directories-and-files]]
 === SMB-Beschränkung für versteckte Verzeichnisse und Dateien
 
 Eine SMB-Einschränkung betrifft versteckte Verzeichnisse und Dateien beim Synchronisieren von Daten zwischen SMB-Servern.  Wenn eines der Verzeichnisse oder Dateien auf dem Quell-SMB-Server durch Windows ausgeblendet wurde, wird das ausgeblendete Attribut nicht auf den Ziel-SMB-Server kopiert.
 
 
 
+[[smb-sync-behavior-due-to-case-insensitivity-limitation]]
 === SMB-Synchronisierungsverhalten aufgrund der Einschränkung der Groß-/Kleinschreibung
 
 Das SMB-Protokoll berücksichtigt die Groß- und Kleinschreibung nicht, d. h. Groß- und Kleinbuchstaben werden als identisch behandelt.  Dieses Verhalten kann zum Überschreiben von Dateien und zu Fehlern beim Kopieren von Verzeichnissen führen, wenn eine Synchronisierungsbeziehung einen SMB-Server umfasst und auf dem Ziel bereits Daten vorhanden sind.

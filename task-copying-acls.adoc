@@ -23,6 +23,7 @@ NetApp Copy and Sync kann Zugriffskontrolllisten (ACLs) zwischen SMB-Freigaben u
 
 
 
+[[set-up-copy-and-sync-to-copy-acls]]
 == Einrichten von „Kopieren und Synchronisieren“ zum Kopieren von ACLs
 
 Kopieren Sie ACLs zwischen SMB-Freigaben und zwischen SMB-Freigaben und Objektspeicher, indem Sie beim Erstellen einer Beziehung oder danach eine Einstellung aktivieren.
@@ -73,6 +74,7 @@ Beim Synchronisieren von Daten behält Copy and Sync die ACLs zwischen Quelle un
 
 
 
+[[manually-copy-acls-between-smb-shares]]
 == Manuelles Kopieren von ACLs zwischen SMB-Freigaben
 
 Sie können ACLs zwischen SMB-Freigaben manuell beibehalten, indem Sie den Windows-Befehl „Robocopy“ verwenden.

@@ -16,10 +16,11 @@ summary: Erstellen und zeigen Sie Berichte an, um Informationen zu erhalten, die
 [role="lead"]
 Erstellen und zeigen Sie Berichte in NetApp Copy and Sync an, um Informationen zu erhalten, die Sie mit Hilfe von NetApp -Mitarbeitern verwenden können, um die Konfiguration eines Datenbrokers zu optimieren und die Leistung zu verbessern.
 
-Jeder Bericht enthält ausführliche Details zu einem Pfad in einer Synchronisierungsbeziehung.  Es enthält Informationen zur Anzahl der vorhandenen Verzeichnisse, Dateien und symbolischen Links, zur Verteilung der Dateigrößen, zur Tiefe und Breite der Verzeichnisse sowie zu Änderungs- und Zugriffszeiten.  Dies unterscheidet sich von Synchronisierungsstatistiken, die über das Dashboard verfügbar sind, nachdem https://docs.netapp.com/us-en/bluexp-copy-sync/task-creating-relationships.html["erfolgreiches Erstellen und Abschließen einer Synchronisierung"] .
+Jeder Bericht liefert detaillierte Informationen zu einem Pfad in einer Synchronisierungsbeziehung. Er enthält Angaben zur Anzahl der Verzeichnisse, Dateien und symbolischen Links, zur Verteilung der Dateigrößen, zur Tiefe und Breite der Verzeichnisse sowie zu Änderungs- und Zugriffszeiten. Dies unterscheidet sich von den Synchronisierungsstatistiken, die nach link:task-creating-relationships.html["erfolgreiches Erstellen und Abschließen einer Synchronisierung"] im Dashboard verfügbar sind.
 
 
 
+[[create-reports]]
 == Erstellen von Berichten
 
 Jedes Mal, wenn Sie einen Bericht erstellen, scannt Copy and Sync den Pfad und fasst die Details dann in einem Bericht zusammen.
@@ -48,6 +49,7 @@ image:screenshot_sync_report_object.gif["Ein Bericht, der die Anzahl der Pfadele
 
 
 
+[[download-reports]]
 == Berichte herunterladen
 
 Sie können einen Bericht im PDF-Format herunterladen, um ihn offline anzuzeigen oder freizugeben.
@@ -64,6 +66,7 @@ image:screenshot-sync-download-report.png["Ein Screenshot der Option „PDF heru
 
 
 
+[[view-report-errors]]
 == Berichtsfehler anzeigen
 
 Die Pfadtabelle gibt an, ob im aktuellsten Bericht Fehler vorhanden sind.  Ein Fehler weist auf ein Problem hin, das beim Scannen des Pfads bei Copy and Sync aufgetreten ist.
@@ -88,6 +91,7 @@ Nachdem Sie das Problem behoben haben, sollte der Fehler beim nächsten Ausführ
 
 
 
+[[delete-reports]]
 == Berichte löschen
 
 Sie können einen Bericht löschen, wenn dieser einen Fehler enthielt, den Sie behoben haben, oder wenn der Bericht mit einer Synchronisierungsbeziehung zusammenhängt, die Sie entfernt haben.

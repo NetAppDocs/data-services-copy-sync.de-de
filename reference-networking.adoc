@@ -18,12 +18,14 @@ Die Vernetzung für NetApp Copy and Sync umfasst die Konnektivität zwischen der
 
 
 
+[[data-broker-location]]
 == Standort des Datenbrokers
 
 Eine Datenbrokergruppe besteht aus einem oder mehreren Datenbrokern, die in der Cloud oder bei Ihnen vor Ort installiert sind.
 
 
 
+[[data-broker-in-the-cloud]]
 === Datenbroker in der Cloud
 
 Das folgende Bild zeigt einen Datenbroker, der in der Cloud ausgeführt wird, entweder in AWS, Google Cloud oder Azure.  Quelle und Ziel können an jedem beliebigen Ort liegen, solange eine Verbindung zum Datenbroker besteht.  Beispielsweise verfügen Sie möglicherweise über eine VPN-Verbindung von Ihrem Rechenzentrum zu Ihrem Cloud-Anbieter.
@@ -35,6 +37,7 @@ image:diagram_networking_cloud2.png["Ein Diagramm, das Copy and Sync, den in der
 
 
 
+[[data-broker-on-your-premises]]
 === Datenbroker bei Ihnen vor Ort
 
 Das folgende Bild zeigt den Datenbroker, der vor Ort in einem Rechenzentrum ausgeführt wird.  Auch hier gilt: Quelle und Ziel können an jedem beliebigen Ort liegen, solange eine Verbindung zum Datenbroker besteht.
@@ -43,6 +46,7 @@ image:diagram_networking_onprem.png["Ein Diagramm, das Copy and Sync, den vor Or
 
 
 
+[[networking-requirements]]
 == Netzwerkanforderungen
 
 * Quelle und Ziel müssen über eine Netzwerkverbindung zur Datenbrokergruppe verfügen.
@@ -55,12 +59,14 @@ Wenn sich beispielsweise ein NFS-Server in Ihrem Rechenzentrum befindet und ein 
 
 
 
+[[networking-endpoints]]
 == Netzwerkendpunkte
 
 Der NetApp Datenbroker benötigt ausgehenden Internetzugriff über Port 443, um mit Copy and Sync zu kommunizieren und einige andere Dienste und Repositories zu kontaktieren.  Ihr lokaler Webbrowser benötigt für bestimmte Aktionen auch Zugriff auf Endpunkte.  Wenn Sie die ausgehende Konnektivität einschränken müssen, beachten Sie beim Konfigurieren Ihrer Firewall für ausgehenden Datenverkehr die folgende Liste von Endpunkten.
 
 
 
+[[data-broker-endpoints]]
 === Datenbroker-Endpunkte
 
 Ein Datenbroker kontaktiert die folgenden Endpunkte:
@@ -116,6 +122,7 @@ Ein Datenbroker kontaktiert die folgenden Endpunkte:
 |===
 
 
+[[web-browser-endpoints]]
 === Webbrowser-Endpunkte
 
 Ihr Webbrowser benötigt Zugriff auf den folgenden Endpunkt, um Protokolle zur Fehlerbehebung herunterzuladen:

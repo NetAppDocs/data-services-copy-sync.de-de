@@ -20,18 +20,21 @@ Sie haben auch die Möglichkeit, den Datenbroker auf einem vorhandenen Linux-Hos
 
 
 
+[[supported-google-cloud-regions]]
 == Unterstützte Google Cloud-Regionen
 
 Alle Regionen werden unterstützt.
 
 
 
+[[root-privileges]]
 == Root-Berechtigungen
 
 Die Data Broker-Software wird automatisch als Root auf dem Linux-Host ausgeführt.  Für Data Broker-Operationen ist die Ausführung als Root erforderlich.  Beispielsweise zum Mounten von Freigaben.
 
 
 
+[[networking-requirements]]
 == Netzwerkanforderungen
 
 * Der Datenbroker benötigt eine ausgehende Internetverbindung, damit er Copy and Sync über Port 443 nach Aufgaben abfragen kann.
@@ -46,6 +49,7 @@ Wenn Sie die ausgehende Konnektivität einschränken müssen, lesen Sielink:refe
 
 
 
+[[permissions-required-to-deploy-the-data-broker-in-google-cloud]]
 == Erforderliche Berechtigungen zum Bereitstellen des Datenbrokers in Google Cloud
 
 Stellen Sie sicher, dass der Google Cloud-Benutzer, der den Datenbroker bereitstellt, über die folgenden Berechtigungen verfügt:
@@ -61,6 +65,7 @@ Stellen Sie sicher, dass der Google Cloud-Benutzer, der den Datenbroker bereitst
 ----
 
 
+[[permissions-required-for-the-service-account]]
 == Für das Dienstkonto erforderliche Berechtigungen
 
 Wenn Sie den Datenbroker bereitstellen, müssen Sie ein Dienstkonto auswählen, das über die folgenden Berechtigungen verfügt:
@@ -101,6 +106,7 @@ Hinweise:
 
 
 
+[[create-the-data-broker]]
 == Erstellen des Datenbrokers
 
 Es gibt mehrere Möglichkeiten, einen neuen Datenbroker zu erstellen.  Diese Schritte beschreiben, wie Sie einen Datenbroker in Google Cloud installieren, wenn Sie eine Synchronisierungsbeziehung erstellen.
@@ -144,6 +150,7 @@ Sie haben einen Datenbroker in Google Cloud bereitgestellt und eine neue Synchro
 
 
 
+[[provide-permissions-to-use-buckets-in-other-google-cloud-projects]]
 == Erteilen Sie Berechtigungen zur Verwendung von Buckets in anderen Google Cloud-Projekten
 
 Wenn Sie eine Synchronisierungsbeziehung erstellen und Google Cloud Storage als Quelle oder Ziel auswählen, können Sie mit „Kopieren und Synchronisieren“ aus den Buckets auswählen, für deren Verwendung das Dienstkonto des Datenbrokers berechtigt ist.  Standardmäßig umfasst dies die Buckets, die sich im _gleichen_ Projekt wie das Data Broker-Dienstkonto befinden.  Sie können jedoch Buckets aus _anderen_ Projekten auswählen, wenn Sie die erforderlichen Berechtigungen erteilen.
@@ -163,6 +170,7 @@ Wenn Sie eine Synchronisierungsbeziehung einrichten, können Sie jetzt diesen Bu
 
 
 
+[[details-about-the-data-broker-vm-instance]]
 == Details zur Data Broker-VM-Instanz
 
 Copy and Sync erstellt mithilfe der folgenden Konfiguration einen Datenbroker in Google Cloud.

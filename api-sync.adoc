@@ -18,6 +18,7 @@ Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync Funktion
 
 
 
+[[get-started]]
 == Erste Schritte
 
 Um mit der Copy and Sync-API zu beginnen, benötigen Sie ein Benutzertoken und Ihre NetApp Console -ID.  Sie müssen das Token und die Konto-ID zum Autorisierungsheader hinzufügen, wenn Sie API-Aufrufe tätigen.
@@ -89,6 +90,7 @@ Die API-Antwort enthält ein Feld „expires_in“, das angibt, wann das Token a
 
 
 
+[[use-list-apis]]
 == Verwenden von Listen-APIs
 
 Listen-APIs sind asynchrone APIs, daher wird das Ergebnis nicht sofort zurückgegeben (zum Beispiel: `GET /data-brokers/{id}/list-nfs-export-folders` Und `GET /data-brokers/{id}/list-s3-buckets` ).  Die einzige Antwort vom Server ist der HTTP-Status 202.  Um das tatsächliche Ergebnis zu erhalten, müssen Sie die `GET /messages/client` API.
@@ -185,6 +187,7 @@ Das Ergebnis ist ein Array von Nachrichten.  In jeder Nachricht befindet sich ei
 ----
 
 
+[[api-reference]]
 == API-Referenz
 
 Dokumentation für jede Copy- und Sync-API ist verfügbar unter https://api.cloudsync.netapp.com/docs[] .

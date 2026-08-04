@@ -18,6 +18,7 @@ Wenn Sie eine neue Datenbrokergruppe für NetApp Copy and Sync erstellen, wähle
 
 
 
+[[linux-host-requirements]]
 == Linux-Hostanforderungen
 
 * *Node.js-Kompatibilität*: v25.x
@@ -50,12 +51,14 @@ SELinux erzwingt eine Richtlinie, die Software-Updates des Datenbrokers blockier
 
 
 
+[[root-privileges]]
 == Root-Berechtigungen
 
 Die Data Broker-Software wird automatisch als Root auf dem Linux-Host ausgeführt.  Für Data Broker-Operationen ist die Ausführung als Root erforderlich.  Beispielsweise zum Mounten von Freigaben.
 
 
 
+[[networking-requirements]]
 == Netzwerkanforderungen
 
 * Der Linux-Host muss über eine Verbindung zur Quelle und zum Ziel verfügen.
@@ -66,6 +69,7 @@ Die Data Broker-Software wird automatisch als Root auf dem Linux-Host ausgeführ
 
 
 
+[[enable-access-to-aws]]
 == Aktivieren des Zugriffs auf AWS
 
 Wenn Sie den Datenbroker mit einer Synchronisierungsbeziehung verwenden möchten, die einen S3-Bucket umfasst, sollten Sie den Linux-Host für den AWS-Zugriff vorbereiten. Wenn Sie den Datenbroker installieren, müssen Sie AWS-Schlüssel für einen AWS-Benutzer bereitstellen, der über programmgesteuerten Zugriff und bestimmte Berechtigungen verfügt.
@@ -86,6 +90,7 @@ Denken Sie daran, die AWS-Schlüssel zu kopieren, da Sie diese bei der Installat
 
 
 
+[[enable-access-to-google-cloud]]
 == Zugriff auf Google Cloud aktivieren
 
 Wenn Sie den Datenbroker mit einer Synchronisierungsbeziehung verwenden möchten, die einen Google Cloud Storage-Bucket umfasst, sollten Sie den Linux-Host für den Google Cloud-Zugriff vorbereiten. Wenn Sie den Datenbroker installieren, müssen Sie einen Schlüssel für ein Dienstkonto mit bestimmten Berechtigungen angeben.
@@ -108,12 +113,14 @@ NOTE: Wenn Sie einen Schlüssel erstellen, wird die Datei generiert und auf Ihre
 
 
 
+[[enable-access-to-microsoft-azure]]
 == Aktivieren des Zugriffs auf Microsoft Azure
 
 Der Zugriff auf Azure wird pro Beziehung definiert, indem im Assistenten „Beziehung synchronisieren“ ein Speicherkonto und eine Verbindungszeichenfolge angegeben werden.
 
 
 
+[[install-the-data-broker]]
 == Installieren des Datenbrokers
 
 Sie können einen Datenbroker auf einem Linux-Host installieren, wenn Sie eine Synchronisierungsbeziehung erstellen.

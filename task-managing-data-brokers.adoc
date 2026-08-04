@@ -18,12 +18,14 @@ Eine Datenbrokergruppe in NetApp Copy and Sync synchronisiert Daten von einem Qu
 
 
 
+[[how-data-broker-groups-work]]
 == So funktionieren Datenbrokergruppen
 
 Eine Datenbrokergruppe kann einen oder mehrere Datenbroker umfassen.  Durch die Gruppierung von Datenbrokern kann die Leistung von Synchronisierungsbeziehungen verbessert werden.
 
 
 
+[[groups-can-manage-several-relationships]]
 === Gruppen können mehrere Beziehungen verwalten
 
 Eine Datenbrokergruppe kann eine oder mehrere Synchronisierungsbeziehungen gleichzeitig verwalten.
@@ -39,12 +41,14 @@ Sie möchten die Leistung der Beziehung 1 beschleunigen und fügen daher der Dat
 
 
 
+[[number-of-data-brokers-in-a-group]]
 === Anzahl der Datenbroker in einer Gruppe
 
 In vielen Fällen kann ein einzelner Datenbroker die Leistungsanforderungen für eine Synchronisierungsbeziehung erfüllen.  Wenn dies nicht der Fall ist, können Sie die Synchronisierungsleistung beschleunigen, indem Sie der Gruppe zusätzliche Datenbroker hinzufügen.  Sie sollten jedoch zunächst andere Faktoren prüfen, die die Synchronisierungsleistung beeinträchtigen können. link:faq.html#how-many-data-brokers-are-required-in-a-group["Erfahren Sie mehr darüber, wie Sie feststellen, wann mehrere Datenbroker erforderlich sind"] .
 
 
 
+[[security-recommendations]]
 == Sicherheitsempfehlungen
 
 Um die Sicherheit Ihrer Data Broker-Maschine zu gewährleisten, empfiehlt NetApp Folgendes:
@@ -59,6 +63,7 @@ Diese Sicherheitsempfehlungen können dazu beitragen, nicht autorisierte Verbind
 
 
 
+[[add-a-new-data-broker-to-a-group]]
 == Einen neuen Datenbroker zu einer Gruppe hinzufügen
 
 Es gibt mehrere Möglichkeiten, einen neuen Datenbroker zu erstellen:
@@ -118,6 +123,7 @@ Hilfe finden Sie auf den folgenden Seiten:
 
 
 
+[[edit-a-groups-name]]
 == Den Namen einer Gruppe bearbeiten
 
 Ändern Sie den Namen einer Datenbrokergruppe jederzeit.
@@ -137,6 +143,7 @@ Kopieren und Synchronisieren aktualisiert den Namen der Datenbrokergruppe.
 
 
 
+[[set-up-a-unified-configuration]]
 == Einrichten einer einheitlichen Konfiguration
 
 Wenn während des Synchronisierungsprozesses einer Synchronisierungsbeziehung Fehler auftreten, kann die Vereinheitlichung der Parallelität der Datenbrokergruppe dazu beitragen, die Anzahl der Synchronisierungsfehler zu verringern.  Beachten Sie, dass Änderungen an der Gruppenkonfiguration die Leistung beeinträchtigen können, indem sie die Übertragung verlangsamen.
@@ -166,6 +173,7 @@ Beachten Sie Folgendes:
 
 
 
+[[move-data-brokers-between-groups]]
 == Verschieben Sie Datenbroker zwischen Gruppen
 
 Verschieben Sie einen Datenbroker von einer Gruppe in eine andere, wenn Sie die Leistung der Zieldatenbrokergruppe beschleunigen müssen.
@@ -195,6 +203,7 @@ Durch Kopieren und Synchronisieren wird der Datenbroker in eine neue oder vorhan
 
 
 
+[[update-proxy-configuration]]
 == Aktualisieren der Proxy-Konfiguration
 
 Aktualisieren Sie die Proxy-Konfiguration für einen Datenbroker, indem Sie Details zu einer neuen Proxy-Konfiguration hinzufügen oder die vorhandene Proxy-Konfiguration bearbeiten.
@@ -213,6 +222,7 @@ Copy and Sync aktualisiert den Datenbroker, um die Proxy-Konfiguration für den 
 
 
 
+[[view-a-data-brokers-configuration]]
 == Anzeigen der Konfiguration eines Datenbrokers
 
 Möglicherweise möchten Sie Details zu einem Datenbroker anzeigen, um beispielsweise dessen Hostnamen, IP-Adresse, verfügbare CPU und RAM usw. zu ermitteln.
@@ -242,6 +252,7 @@ image:screenshot_sync_data_broker_details.gif["Ein Screenshot mit Informationen 
 
 
 
+[[address-issues-with-a-data-broker]]
 == Beheben Sie Probleme mit einem Datenbroker
 
 Copy and Sync zeigt für jeden Datenbroker einen Status an, der Ihnen bei der Fehlerbehebung helfen kann.
@@ -261,6 +272,7 @@ Beispielsweise müssen Sie den Datenbroker möglicherweise einfach neu starten, 
 
 
 
+[[remove-a-data-broker-from-a-group]]
 == Entfernen eines Datenbrokers aus einer Gruppe
 
 Sie können einen Datenbroker aus einer Gruppe entfernen, wenn er nicht mehr benötigt wird oder die anfängliche Bereitstellung fehlgeschlagen ist.  Diese Aktion löscht nur den Datenbroker aus den Datensätzen von Copy and Sync.  Sie müssen den Datenbroker und alle zusätzlichen Cloud-Ressourcen manuell selbst löschen.
@@ -286,6 +298,7 @@ Kopieren und Synchronisieren entfernt den Datenbroker aus der Gruppe.
 
 
 
+[[delete-a-data-broker-group]]
 == Löschen einer Datenbrokergruppe
 
 Wenn eine Datenbrokergruppe keine Synchronisierungsbeziehungen mehr verwaltet, können Sie die Gruppe löschen, wodurch alle Datenbroker aus „Kopieren und Synchronisieren“ entfernt werden.

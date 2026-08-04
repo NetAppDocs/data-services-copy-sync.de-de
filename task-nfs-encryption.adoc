@@ -20,6 +20,7 @@ Beispielsweise möchten Sie möglicherweise Daten zwischen zwei NFS-Servern sync
 
 
 
+[[how-data-in-flight-encryption-works]]
 == So funktioniert die Data-in-Flight-Verschlüsselung
 
 Die Data-in-Flight-Verschlüsselung verschlüsselt NFS-Daten, wenn sie über das Netzwerk zwischen zwei Datenbrokern gesendet werden.  Das folgende Bild zeigt eine Beziehung zwischen zwei NFS-Servern und zwei Datenbrokern:
@@ -44,6 +45,7 @@ Wenn Sie Daten häufiger synchronisieren möchten,link:task-managing-relationshi
 
 
 
+[[supported-nfs-versions]]
 == Unterstützte NFS-Versionen
 
 * Für NFS-Server wird die Data-in-Flight-Verschlüsselung mit den NFS-Versionen 3, 4.0, 4.1 und 4.2 unterstützt.
@@ -52,12 +54,14 @@ Wenn Sie Daten häufiger synchronisieren möchten,link:task-managing-relationshi
 
 
 
+[[proxy-server-limitation]]
 == Proxyserver-Beschränkung
 
 Wenn Sie eine verschlüsselte Synchronisierungsbeziehung erstellen, werden die verschlüsselten Daten über HTTPS gesendet und können nicht über einen Proxyserver weitergeleitet werden.
 
 
 
+[[what-youll-need-to-get-started]]
 == Was Sie für den Einstieg benötigen
 
 Stellen Sie sicher, dass Sie Folgendes haben:
@@ -85,6 +89,7 @@ Wenn Sie noch keinen Datenbroker bereitgestellt haben, überprüfen Sie die Anfo
 
 
 
+[[sync-nfs-data-using-data-in-flight-encryption]]
 == Synchronisieren Sie NFS-Daten mithilfe der Data-in-Flight-Verschlüsselung
 
 Erstellen Sie eine neue Synchronisierungsbeziehung zwischen zwei NFS-Servern oder zwischen Azure NetApp Files, aktivieren Sie die Option zur In-Flight-Verschlüsselung und folgen Sie den Anweisungen.

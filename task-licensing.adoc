@@ -28,6 +28,7 @@ Lizenzen sollten über NetApp Copy and Sync oder die entsprechende Website und *
 
 
 
+[[awssubscribe-from-aws]]
 == [[aws]]Abonnieren von AWS
 
 AWS ermöglicht Ihnen die nutzungsbasierte oder jährliche Zahlung.
@@ -54,6 +55,7 @@ video::796ffd6d-cade-4750-8504-b24c010b225d[panopto]
 
 
 
+[[azuresubscribe-from-azure]]
 == [[azure]]Abonnieren von Azure
 
 Azure ermöglicht Ihnen die nutzungsbasierte oder jährliche Zahlung.
@@ -82,6 +84,7 @@ video::a6a39447-b7b1-42f6-9c89-b24c010b21b9[panopto]
 
 
 
+[[licensespurchase-licenses-from-netapp-and-add-them-to-copy-and-sync]]
 == [[Lizenzen]]Lizenzen von NetApp kaufen und zu Copy and Sync hinzufügen
 
 Um Ihre Synchronisierungsbeziehungen im Voraus zu bezahlen, müssen Sie eine oder mehrere Lizenzen erwerben und sie zu Copy and Sync hinzufügen.
@@ -109,6 +112,7 @@ Sie benötigen die Seriennummer Ihrer Lizenz sowie den Benutzernamen und das Ken
 
 
 
+[[update-a-license]]
 == Aktualisieren einer Lizenz
 
 Wenn Sie eine Copy and Sync-Lizenz verlängert haben, die Sie bei NetApp erworben haben, wird das neue Ablaufdatum in Copy and Sync nicht automatisch aktualisiert.  Sie müssen die Lizenz erneut hinzufügen, um das Ablaufdatum zu aktualisieren.  Lizenzen sollten über Copy and Sync oder die entsprechende Website und *nicht* über die NetApp Console -Abonnements verwaltet werden.

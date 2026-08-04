@@ -20,18 +20,21 @@ Sie haben auch die Möglichkeit, den Datenbroker auf einem vorhandenen Linux-Hos
 
 
 
+[[supported-aws-regions]]
 == Unterstützte AWS-Regionen
 
 Alle Regionen außer China werden unterstützt.
 
 
 
+[[root-privileges]]
 == Root-Berechtigungen
 
 Die Data Broker-Software wird automatisch als Root auf dem Linux-Host ausgeführt.  Für Data Broker-Operationen ist die Ausführung als Root erforderlich.  Beispielsweise zum Mounten von Freigaben.
 
 
 
+[[networking-requirements]]
 == Netzwerkanforderungen
 
 * Der Datenbroker benötigt eine ausgehende Internetverbindung, damit er Copy and Sync über Port 443 nach Aufgaben abfragen kann.
@@ -46,12 +49,14 @@ Wenn Sie die ausgehende Konnektivität einschränken müssen, lesen Sielink:refe
 
 
 
+[[permissions-required-to-deploy-the-data-broker-in-aws]]
 == Erforderliche Berechtigungen zum Bereitstellen des Datenbrokers in AWS
 
 Das AWS-Benutzerkonto, das Sie zum Bereitstellen des Datenbrokers verwenden, muss über die in https://s3.amazonaws.com/metadata.datafabric.io/docs/aws_iam_policy.json["diese von NetApp bereitgestellte Richtlinie"^] .
 
 
 
+[[iamrequirements-to-use-your-own-iam-role-with-the-aws-data-broker]]
 == [[iam]]Voraussetzungen zur Nutzung einer eigenen IAM-Rolle beim AWS-Datenbroker
 
 Wenn Copy and Sync den Datenbroker bereitstellt, wird eine IAM-Rolle für die Datenbrokerinstanz erstellt. Sie können den Datenbroker bei Bedarf mit Ihrer eigenen IAM-Rolle bereitstellen.  Sie können diese Option verwenden, wenn in Ihrer Organisation strenge Sicherheitsrichtlinien gelten.
@@ -66,6 +71,7 @@ Führen Sie die folgenden Schritte aus, um die IAM-Rolle beim Bereitstellen des 
 
 
 
+[[create-the-data-broker]]
 == Erstellen des Datenbrokers
 
 Es gibt mehrere Möglichkeiten, einen neuen Datenbroker zu erstellen.  Diese Schritte beschreiben, wie Sie beim Erstellen einer Synchronisierungsbeziehung einen Datenbroker in AWS installieren.
@@ -118,6 +124,7 @@ Sie haben einen Datenbroker in AWS bereitgestellt und eine neue Synchronisierung
 
 
 
+[[details-about-the-data-broker-instance]]
 == Details zur Data Broker-Instanz
 
 Copy and Sync erstellt einen Datenbroker in AWS mit der folgenden Konfiguration.

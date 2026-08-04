@@ -20,6 +20,7 @@ Lizenzen sollten über NetApp Copy and Sync oder die entsprechende Website und *
 
 
 
+[[marketplace-subscription]]
 == Marktplatz-Abonnement
 
 Wenn Sie Copy and Sync von AWS oder Azure abonnieren, können Sie stundenweise oder jährlich bezahlen. link:task-licensing.html["Sie können entweder über AWS oder Azure abonnieren"] , je nachdem, wo Sie die Rechnung erhalten möchten.
@@ -31,6 +32,7 @@ Copy and Sync unterstützt nur Marketplace-Abonnements von **AWS** und **Azure**
 ====
 
 
+[[hourly-subscription]]
 === Stundenabonnement
 
 Bei einem stundenweisen Pay-as-you-go-Abonnement werden Ihnen stündlich Gebühren basierend auf der Anzahl der von Ihnen erstellten Synchronisierungsbeziehungen berechnet.
@@ -41,6 +43,7 @@ Bei einem stundenweisen Pay-as-you-go-Abonnement werden Ihnen stündlich Gebühr
 
 
 
+[[annual-subscription]]
 === Jahresabonnement
 
 Ein Jahresabonnement bietet eine Lizenz für 20 Synchronisierungsbeziehungen, die Sie im Voraus bezahlen.  Wenn Sie über 20 Synchronisierungsbeziehungen hinausgehen und über AWS abonniert haben, zahlen Sie für die zusätzlichen Beziehungen stundenweise.
@@ -49,6 +52,7 @@ https://aws.amazon.com/marketplace/pp/B06XX5V3M2["Jährliche Preise in AWS anzei
 
 
 
+[[licenses-from-netapp]]
 == Lizenzen von NetApp
 
 Eine weitere Möglichkeit, Synchronisierungsbeziehungen im Voraus zu bezahlen, besteht darin, Lizenzen direkt von NetApp zu erwerben.  Mit jeder Lizenz können Sie bis zu 20 Synchronisierungsbeziehungen erstellen.
@@ -59,6 +63,7 @@ link:task-licensing.html["Erfahren Sie, wie Sie Lizenzen erwerben und zu NetApp 
 
 
 
+[[license-terms]]
 === Lizenzbedingungen
 
 Kunden, die eine Bring Your Own License (BYOL) zum Kopieren und Synchronisieren erwerben, sollten sich der mit der Lizenzberechtigung verbundenen Einschränkungen bewusst sein.
