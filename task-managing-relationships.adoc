@@ -134,7 +134,17 @@ image:screenshot_sync_settings.png["Ein Screenshot, der die Einstellungen für e
 [[deleteonsource]] Hier ist eine kurze Beschreibung jeder Einstellung:
 
 +
-Zeitplan:: Wählen Sie einen wiederkehrenden Zeitplan für zukünftige Synchronisierungen oder deaktivieren Sie den Synchronisierungszeitplan.  Sie können eine Beziehung so planen, dass die Daten alle 1 Minute synchronisiert werden.
+Zeitplan:: Wählen Sie einen wiederkehrenden Zeitplan für zukünftige Synchronisierungen oder deaktivieren Sie den Synchronisierungszeitplan. Eine Beziehung kann so geplant werden, dass Daten bis zu alle 1 Minute synchronisiert werden. Zeitpläne können auch mit stündlicher und täglicher Frequenz festgelegt werden.
++
+--
+
+IMPORTANT: Beim Festlegen des Zeitplans muss ein Wert für den Zeitpunkt eingegeben werden, zu dem *The next sync will automatically start*. Copy and Sync verwendet *UTC*, nicht die lokale Zeit. Dies sollte bei der Festlegung des Zeitplans berücksichtigt werden.
+
+--
+
+
+
+
 Synchronisierungs-Timeout:: Legen Sie fest, ob Copy and Sync eine Datensynchronisierung abbrechen soll, wenn die Synchronisierung nicht innerhalb der angegebenen Anzahl von Minuten, Stunden oder Tagen abgeschlossen wurde.
 Benachrichtigungen:: Ermöglicht Ihnen die Auswahl, ob Sie Kopier- und Synchronisierungsbenachrichtigungen im Benachrichtigungscenter der NetApp Konsole erhalten möchten.  Sie können Benachrichtigungen für erfolgreiche, fehlgeschlagene und abgebrochene Datensynchronisierungen aktivieren.
 +
@@ -150,8 +160,8 @@ Auch wenn Sie diese Attribute deaktivieren, vergleicht Copy and Sync die Quelle 
 
 Sie können den Vergleich der folgenden Attribute durch Kopieren und Synchronisieren aktivieren oder deaktivieren:
 
-** *mtime*: Die letzte Änderungszeit einer Datei.  Dieses Attribut ist für Verzeichnisse nicht gültig.
-** *uid*, *gid* und *mode*: Berechtigungsflags für Linux.
+* *mtime*: Die letzte Änderungszeit einer Datei.  Dieses Attribut ist für Verzeichnisse nicht gültig.
+* *uid*, *gid* und *mode*: Berechtigungsflags für Linux.
 
 
 --
@@ -203,9 +213,12 @@ Dateigröße:: Wählen Sie, ob alle Dateien unabhängig von ihrer Größe oder n
 Änderungsdatum:: Wählen Sie alle Dateien unabhängig vom Datum der letzten Änderung, Dateien, die nach einem bestimmten Datum, vor einem bestimmten Datum oder innerhalb eines bestimmten Zeitraums geändert wurden.
 Erstellungsdatum:: Wenn ein SMB-Server die Quelle ist, können Sie mit dieser Einstellung Dateien synchronisieren, die nach einem bestimmten Datum, vor einem bestimmten Datum oder innerhalb eines bestimmten Zeitraums erstellt wurden.
 ACL – Zugriffskontrollliste:: Kopieren Sie nur ACLs, nur Dateien oder ACLs und Dateien von einem SMB-Server, indem Sie beim Erstellen einer Beziehung oder nach dem Erstellen einer Beziehung eine Einstellung aktivieren.
-
-
++
+--
 . Wählen Sie *Einstellungen speichern*.
+
+
+--
 
 
 .Ergebnis

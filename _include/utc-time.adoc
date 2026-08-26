@@ -1,0 +1,6 @@
+= 
+:allow-uri-read: 
+
+
+
+IMPORTANT: Beim Festlegen des Zeitplans muss ein Wert für den Zeitpunkt eingegeben werden, zu dem *The next sync will automatically start*. Copy and Sync verwendet *UTC*, nicht die lokale Zeit. Dies sollte bei der Festlegung des Zeitplans berücksichtigt werden.

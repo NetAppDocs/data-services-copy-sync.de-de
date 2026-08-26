@@ -109,7 +109,17 @@ image:screenshot_bucket_setup.gif["Dieser Screenshot zeigt die Seite „Bucket-S
 
 . [[Einstellungen]]Definieren Sie auf der Seite *Einstellungen*, wie Quelldateien und -ordner am Zielspeicherort synchronisiert und verwaltet werden:
 +
-Zeitplan:: Wählen Sie einen wiederkehrenden Zeitplan für zukünftige Synchronisierungen oder deaktivieren Sie den Synchronisierungszeitplan.  Sie können eine Beziehung so planen, dass die Daten alle 1 Minute synchronisiert werden.
+Zeitplan:: Wählen Sie einen wiederkehrenden Zeitplan für zukünftige Synchronisierungen oder deaktivieren Sie den Synchronisierungszeitplan. Eine Beziehung kann so geplant werden, dass Daten bis zu alle 1 Minute synchronisiert werden. Zeitpläne können auch mit stündlicher und täglicher Frequenz festgelegt werden.
++
+--
+
+IMPORTANT: Beim Festlegen des Zeitplans muss ein Wert für den Zeitpunkt eingegeben werden, zu dem *The next sync will automatically start*. Copy and Sync verwendet *UTC*, nicht die lokale Zeit. Dies sollte bei der Festlegung des Zeitplans berücksichtigt werden.
+
+--
+
+
+
+
 Synchronisierungs-Timeout:: Legen Sie fest, ob Copy and Sync eine Datensynchronisierung abbrechen soll, wenn die Synchronisierung nicht innerhalb der angegebenen Anzahl von Minuten, Stunden oder Tagen abgeschlossen ist.
 Benachrichtigungen:: Ermöglicht Ihnen die Auswahl, ob Sie Kopier- und Synchronisierungsbenachrichtigungen im Benachrichtigungscenter der NetApp Konsole erhalten möchten.  Sie können Benachrichtigungen für erfolgreiche, fehlgeschlagene und abgebrochene Datensynchronisierungen aktivieren.
 Wiederholungsversuche:: Definieren Sie, wie oft Copy and Sync erneut versuchen soll, eine Datei zu synchronisieren, bevor sie übersprungen wird.
@@ -120,17 +130,17 @@ Diese Einstellung ist nur verfügbar, wenn Sie eine Synchronisierungsbeziehung e
 
 Wenn Sie diese Einstellung aktivieren, wirkt sich dies wie folgt auf andere Funktionen aus:
 
-** Der Synchronisierungszeitplan ist deaktiviert.
-** Die folgenden Einstellungen werden auf ihre Standardwerte zurückgesetzt: Synchronisierungszeitüberschreitung, Zuletzt geänderte Dateien und Änderungsdatum.
-** Wenn S3 die Quelle ist, ist die Filterung nach Größe nur bei Kopierereignissen aktiv (nicht bei Löschereignissen).
-** Nachdem die Beziehung erstellt wurde, können Sie sie nur beschleunigen oder löschen.  Sie können Synchronisierungen nicht abbrechen, Einstellungen nicht ändern oder Berichte anzeigen.
+* Der Synchronisierungszeitplan ist deaktiviert.
+* Die folgenden Einstellungen werden auf ihre Standardwerte zurückgesetzt: Synchronisierungszeitüberschreitung, Zuletzt geänderte Dateien und Änderungsdatum.
+* Wenn S3 die Quelle ist, ist die Filterung nach Größe nur bei Kopierereignissen aktiv (nicht bei Löschereignissen).
+* Nachdem die Beziehung erstellt wurde, können Sie sie nur beschleunigen oder löschen.  Sie können Synchronisierungen nicht abbrechen, Einstellungen nicht ändern oder Berichte anzeigen.
 +
 Es ist möglich, eine Continuous Sync-Beziehung mit einem externen Bucket zu erstellen.  Führen Sie dazu die folgenden Schritte aus:
 
 +
-... Gehen Sie zur Google Cloud-Konsole für das Projekt des externen Buckets.
-... Gehen Sie zu *Cloud-Speicher > Einstellungen > Cloud-Speicher-Dienstkonto*.
-... Aktualisieren Sie die Datei local.json:
+.. Gehen Sie zur Google Cloud-Konsole für das Projekt des externen Buckets.
+.. Gehen Sie zu *Cloud-Speicher > Einstellungen > Cloud-Speicher-Dienstkonto*.
+.. Aktualisieren Sie die Datei local.json:
 +
 [source, json]
 ----
@@ -142,13 +152,13 @@ Es ist möglich, eine Continuous Sync-Beziehung mit einem externen Bucket zu ers
 }
 }
 ----
-... Starten Sie den Datenbroker neu:
+.. Starten Sie den Datenbroker neu:
 +
-.... sudo pm2 alles stoppen
-.... sudo pm2 starte alles
+... sudo pm2 alles stoppen
+... sudo pm2 starte alles
 
 
-... Erstellen Sie eine Continuous Sync-Beziehung mit dem entsprechenden externen Bucket.
+.. Erstellen Sie eine Continuous Sync-Beziehung mit dem entsprechenden externen Bucket.
 +
 
 NOTE: Ein Datenbroker, der zum Erstellen einer kontinuierlichen Synchronisierungsbeziehung mit einem externen Bucket verwendet wird, kann keine weitere kontinuierliche Synchronisierungsbeziehung mit einem Bucket in seinem Projekt erstellen.
@@ -165,8 +175,8 @@ Auch wenn Sie diese Attribute deaktivieren, vergleicht Copy and Sync die Quelle 
 
 Sie können den Vergleich der folgenden Attribute durch Kopieren und Synchronisieren aktivieren oder deaktivieren:
 
-** *mtime*: Die letzte Änderungszeit einer Datei.  Dieses Attribut ist für Verzeichnisse nicht gültig.
-** *uid*, *gid* und *mode*: Berechtigungsflags für Linux.
+* *mtime*: Die letzte Änderungszeit einer Datei.  Dieses Attribut ist für Verzeichnisse nicht gültig.
+* *uid*, *gid* und *mode*: Berechtigungsflags für Linux.
 
 
 --
@@ -179,11 +189,11 @@ Das Kopieren von Tags wird mit Synchronisierungsbeziehungen unterstützt, die Az
 
 Das Kopieren von Metadaten wird mit „Cloud-zu-Cloud“-Beziehungen zwischen den folgenden Endpunkten unterstützt:
 
-** AWS S3
-** Azure-Blob
-** Google Cloud-Speicher
-** IBM Cloud Object Storage
-** StorageGRID
+* AWS S3
+* Azure-Blob
+* Google Cloud-Speicher
+* IBM Cloud Object Storage
+* StorageGRID
 
 
 --
@@ -234,8 +244,8 @@ Dateigröße:: Wählen Sie, ob alle Dateien unabhängig von ihrer Größe oder n
 Änderungsdatum:: Wählen Sie alle Dateien unabhängig vom Datum der letzten Änderung, Dateien, die nach einem bestimmten Datum, vor einem bestimmten Datum oder innerhalb eines bestimmten Zeitraums geändert wurden.
 Erstellungsdatum:: Wenn ein SMB-Server die Quelle ist, können Sie mit dieser Einstellung Dateien synchronisieren, die nach einem bestimmten Datum, vor einem bestimmten Datum oder innerhalb eines bestimmten Zeitraums erstellt wurden.
 ACL – Zugriffskontrollliste:: Kopieren Sie nur ACLs, nur Dateien oder ACLs und Dateien von einem SMB-Server, indem Sie beim Erstellen einer Beziehung oder nach dem Erstellen einer Beziehung eine Einstellung aktivieren.
-
-
++
+--
 . Wählen Sie auf der Seite *Tags/Metadaten* aus, ob ein Schlüssel-Wert-Paar als Tag für alle in den S3-Bucket übertragenen Dateien gespeichert oder allen Dateien ein Schlüssel-Wert-Paar für Metadaten zugewiesen werden soll.
 +
 image:screenshot_relationship_tags.png["Ein Screenshot, der die Seite „Tags/Metadaten“ beim Erstellen einer Synchronisierungsbeziehung mit Amazon S3 zeigt."]
@@ -245,6 +255,9 @@ image:screenshot_relationship_tags.png["Ein Screenshot, der die Seite „Tags/Me
 TIP: Dieselbe Funktion ist beim Synchronisieren von Daten mit StorageGRID und IBM Cloud Object Storage verfügbar.  Für Azure und Google Cloud Storage ist nur die Metadatenoption verfügbar.
 
 . Überprüfen Sie die Details der Synchronisierungsbeziehung und wählen Sie dann *Beziehung erstellen*.
+
+
+--
 
 
 *Ergebnis*
