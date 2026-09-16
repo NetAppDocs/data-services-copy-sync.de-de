@@ -4,7 +4,7 @@ permalink: task-prepare-object-storage.html
 keywords: prepare data broker, data broker, object storage, sync, scanner, configure scanner, bluexp, copy and sync 
 summary: 'Wenn Sie planen, Daten von Objektspeicher zu Objektspeicher (z. B. Amazon S3 zu Azure Blob) mithilfe von NetApp Copy and Sync zu synchronisieren, müssen Sie die Datenbrokergruppe vorbereiten, bevor Sie die Synchronisierungsbeziehung erstellen.' 
 ---
-= Bereiten Sie einen Datenbroker vor, um Daten zwischen Objektspeichern in NetApp Copy and Sync zu synchronisieren
+= Einen Datenbroker für die Objektspeichersynchronisierung in NetApp Copy and Sync vorbereiten
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

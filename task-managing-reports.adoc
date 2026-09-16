@@ -4,7 +4,7 @@ permalink: task-managing-reports.html
 keywords: reports, sync reports, NetApp Copy and Sync reports, report errors, path reports 
 summary: Erstellen und zeigen Sie Berichte an, um Informationen zu erhalten, die Sie mithilfe von NetApp -Mitarbeitern verwenden können, um die Konfiguration eines Datenbrokers zu optimieren und die Leistung zu verbessern. 
 ---
-= Erstellen und Anzeigen von Berichten zur Optimierung Ihrer Konfiguration in NetApp Copy and Sync
+= Erstellen und Anzeigen von Berichten in NetApp Copy and Sync
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

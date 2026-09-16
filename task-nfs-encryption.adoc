@@ -4,7 +4,7 @@ permalink: task-nfs-encryption.html
 keywords: encryption, in flight, data in flight, in-flight, data-in-flight, nfs, initiator, listener, port 
 summary: Wenn in Ihrem Unternehmen strenge Sicherheitsrichtlinien gelten, synchronisieren Sie Daten zwischen NFS-Servern in verschiedenen Netzwerken mithilfe der Data-in-Flight-Verschlüsselung. 
 ---
-= Synchronisieren Sie NFS-Daten mithilfe der Data-in-Flight-Verschlüsselung in NetApp Copy and Sync
+= Verschlüsselte NFS-Synchronisierungsbeziehungen mit NetApp Copy and Sync erstellen
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

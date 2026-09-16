@@ -4,7 +4,7 @@ permalink: task-licensing.html
 keywords: license, subscription, registering, subscribing, subscribing in aws, subscribing in azure, subscribing to aws, subscribing to azure, aws marketplace, azure marketplace, netapp license, byol license, purchase a license, license settings, pay for relationships, paygo, annual, pay-as-you-go 
 summary: Es gibt zwei Möglichkeiten, nach Ablauf Ihrer 14-tägigen kostenlosen Testversion für Synchronisierungsbeziehungen zu bezahlen.  Die erste Option ist die nutzungsbasierte Bezahlung.  Die zweite Möglichkeit besteht darin, Lizenzen direkt von NetApp zu erwerben. 
 ---
-= Zahlen Sie für Synchronisierungsbeziehungen, nachdem Ihre kostenlose Testversion von NetApp Copy and Sync abgelaufen ist
+= Bezahlung von Synchronisierungsbeziehungen in NetApp Copy and Sync
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

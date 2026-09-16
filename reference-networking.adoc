@@ -4,7 +4,7 @@ permalink: reference-networking.html
 keywords: networking, 443, port, ports, port 443, connections, connectivity, path, paths, vpn, copy and sync, netapp, bluexp, cloud sync,connectivity,data broker 
 summary: Die Vernetzung für NetApp Copy and Sync umfasst die Konnektivität zwischen der Datenbrokergruppe und den Quell- und Zielstandorten sowie eine ausgehende Internetverbindung von Datenbrokern über Port 443. 
 ---
-= Netzwerkübersicht für NetApp Copy and Sync
+= Netzwerkanforderungen für NetApp Copy and Sync
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

@@ -4,7 +4,7 @@ permalink: task-external-vault.html
 keywords: hashicorp, vault, credentials, secrets, API 
 summary: Wenn Sie eine Synchronisierungsbeziehung erstellen, die Amazon S3-, Azure- oder Google Cloud-Anmeldeinformationen erfordert, müssen Sie diese Anmeldeinformationen über die NetApp Copy and Sync -Benutzeroberfläche oder API angeben.  Alternativ können Sie den Datenbroker so einrichten, dass er direkt von einem externen HashiCorp Vault auf die Anmeldeinformationen zugreift. 
 ---
-= Richten Sie eine Datenbrokergruppe ein, um einen externen HashiCorp Vault in NetApp Copy and Sync zu verwenden
+= Einrichten von HashiCorp Vault für eine NetApp Copy and Sync Datenbrokergruppe
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
