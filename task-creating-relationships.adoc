@@ -262,7 +262,7 @@ TIP: Dieselbe Funktion ist beim Synchronisieren von Daten mit StorageGRID und IB
 
 *Ergebnis*
 
-Copy and Sync startet die Synchronisierung der Daten zwischen Quelle und Ziel. Sync-Statistiken darüber, wie lange die Synchronisierung gedauert hat, ob sie angehalten wurde und wie viele Dateien kopiert, gescannt oder gelöscht wurden, sind verfügbar. Anschließend können Sie Ihre link:task-managing-relationships.html["Synchronisierungsbeziehungen"], link:task-managing-data-brokers.html["Verwalten Sie Ihre Datenbroker"] oder link:task-managing-reports.html#creating-reports["Erstellen Sie Berichte zur Optimierung Ihrer Leistung und Konfiguration"] verwalten.
+Copy and Sync startet die Synchronisierung der Daten zwischen Quelle und Ziel. Sync-Statistiken darüber, wie lange die Synchronisierung gedauert hat, ob sie angehalten wurde und wie viele Dateien kopiert, gescannt oder gelöscht wurden, sind verfügbar. Anschließend können Sie Ihre link:task-managing-relationships.html["Synchronisierungsbeziehungen"], link:task-managing-data-brokers.html["Verwalten Sie Ihre Datenbroker"] oder link:task-managing-reports.html["Erstellen Sie Berichte zur Optimierung Ihrer Leistung und Konfiguration"] verwalten.
 
 
 

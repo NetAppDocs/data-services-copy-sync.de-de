@@ -37,7 +37,7 @@ Copy and Sync unterstützt nur Marketplace-Abonnements von **AWS** und **Azure**
 
 Bei einem stundenweisen Pay-as-you-go-Abonnement werden Ihnen stündlich Gebühren basierend auf der Anzahl der von Ihnen erstellten Synchronisierungsbeziehungen berechnet.
 
-* https://azuremarketplace.microsoft.com/en-us/marketplace/apps/netapp.cloud-sync-service?tab=PlansAndPrice["Preise in Azure anzeigen"^]
+* https://marketplace.microsoft.com/en-us/product/netapp.cloud-sync-service?tab=PlansAndPrice["Preise in Azure anzeigen"^]
 * https://aws.amazon.com/marketplace/pp/B01LZV5DUJ["Pay-as-you-go-Preise in AWS anzeigen"^]
 
 
