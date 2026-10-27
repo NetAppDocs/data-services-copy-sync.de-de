@@ -15,8 +15,6 @@
   <block id="2ef9d641d45afe99b74ad6f9a9f797ad" category="inline-link-macro">Versionshinweise zur NetApp Console</block>
   <block id="07a0717927710f1dcb5683cb20238dcb" category="paragraph">Einzelheiten zu den Änderungen finden Sie im<block ref="a3987562479f1a66db4eec298b79e00c" category="inline-link-macro-rx"></block> .</block>
   <block id="d7e55ebe5996d2f4a71007c5b1e1a8f4" category="summary">Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync Funktionen sind auch über RESTful-APIs verfügbar.</block>
-  <block id="fd59b601807b541345b87130ff3bbd48" category="doc">NetApp Copy and Sync -APIs</block>
-  <block id="1a7f2c01296bcc340aecf2c150c0dec3" category="paragraph">Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync Funktionen sind auch über die RESTful-API verfügbar.</block>
   <block id="be11c74c1dd7f307bb80183a90dc2067" category="section-title">Erste Schritte</block>
   <block id="7ec5388381b24f73dd0eed840e406178" category="paragraph">Um mit der Copy and Sync-API zu beginnen, benötigen Sie ein Benutzertoken und Ihre NetApp Console -ID.  Sie müssen das Token und die Konto-ID zum Autorisierungsheader hinzufügen, wenn Sie API-Aufrufe tätigen.</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">Schritte</block>
@@ -1970,7 +1968,6 @@
   <block id="6c786f9f2baf8236d6ee8e864e78e415" category="list-text"><block ref="6c786f9f2baf8236d6ee8e864e78e415" category="inline-link-rx"></block></block>
   <block id="46a9d70b85a901c8a4c1eaf05d1a35db" category="admonition">Beim Festlegen des Zeitplans muss ein Wert für den Zeitpunkt eingegeben werden, zu dem *The next sync will automatically start*. Copy and Sync verwendet *UTC*, nicht die lokale Zeit. Dies sollte bei der Festlegung des Zeitplans berücksichtigt werden.</block>
   <block id="240f236bfdc0495169ba6aec758c6dd2" category="list-text">Wählen Sie einen wiederkehrenden Zeitplan für zukünftige Synchronisierungen oder deaktivieren Sie den Synchronisierungszeitplan. Eine Beziehung kann so geplant werden, dass Daten bis zu alle 1 Minute synchronisiert werden. Zeitpläne können auch mit stündlicher und täglicher Frequenz festgelegt werden.</block>
-  <block id="40d8a3c56d215e830feb9897421666aa" category="doc">Informationen zur Lizenzierung in NetApp Copy and Sync</block>
   <block id="ae93ff3e8a6fd875fb9dfdd2fbbbf45f" category="doc">Technische FAQ zu NetApp Copy and Sync</block>
   <block id="6809b01eb3405addc3e0512ed7f6cf9e" category="doc">Netzwerkanforderungen für NetApp Copy and Sync</block>
   <block id="db37b7240360f352ce5e2bdb05b9f077" category="doc">Quell- und Zielanforderungen für NetApp Copy and Sync</block>
@@ -1984,4 +1981,7 @@
   <block id="f872b6fc1ee78b996195a40e069beff7" category="list-text"><block ref="f872b6fc1ee78b996195a40e069beff7" category="inline-link-rx"></block></block>
   <block id="c067d1adda8060b12c3ecf15c1e29766" category="paragraph">Copy and Sync startet die Synchronisierung der Daten zwischen Quelle und Ziel. Sync-Statistiken darüber, wie lange die Synchronisierung gedauert hat, ob sie angehalten wurde und wie viele Dateien kopiert, gescannt oder gelöscht wurden, sind verfügbar. Anschließend können Sie Ihre <block ref="6d7776ec96aeaba5af380a54aca37776" category="inline-link-macro-rx"></block>, <block ref="a032e3bf506f732a0e85caa4ad9deb9d" category="inline-link-macro-rx"></block> oder <block ref="ac5b6b02729c5e0b93891b823e28e426" category="inline-link-macro-rx"></block> verwalten.</block>
   <block id="8956bebbad93fd0bc94eb7cb7a6eedea" category="paragraph"><block ref="b19ea243cd5e3ea52015c74405abe62c" prefix="" category="inline-code"></block></block>
+  <block id="ac59c297ac7334b9be59392607f97254" category="doc">Verbindung mit der NetApp Copy and Sync API</block>
+  <block id="179cd4e2019e6bd0efc41a52dd0309ce" category="paragraph">Die in der Web-Benutzeroberfläche verfügbaren Copy and Sync Funktionen von NetApp sind auch über die REST API verfügbar.</block>
+  <block id="1ca5468c0099601dc8f36fcd68af7a67" category="doc">Lizenzierungsoptionen in NetApp Copy and Sync</block>
 </blocks>

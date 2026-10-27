@@ -4,7 +4,7 @@ permalink: api-sync.html
 keywords: api, apis, rest, restful, authorization, getting started, body, header, token, reference, expired token, expires, expired, token expired, list apis, 202, https status code 202, status code 202, id, id field, box 
 summary: Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync Funktionen sind auch über RESTful-APIs verfügbar. 
 ---
-= NetApp Copy and Sync -APIs
+= Verbindung mit der NetApp Copy and Sync API
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync
 
 
 [role="lead"]
-Die über die Web-Benutzeroberfläche verfügbaren NetApp Copy and Sync Funktionen sind auch über die RESTful-API verfügbar.
+Die in der Web-Benutzeroberfläche verfügbaren Copy and Sync Funktionen von NetApp sind auch über die REST API verfügbar.
 
 
 

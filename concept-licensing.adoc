@@ -4,7 +4,7 @@ permalink: concept-licensing.html
 keywords: licenses, licensing, subscriptions, annual subscription, paygo, hourly subscription, bluexp 
 summary: Es gibt zwei Möglichkeiten, nach Ablauf Ihrer 14-tägigen kostenlosen Testversion für Synchronisierungsbeziehungen zu bezahlen.  Die erste Möglichkeit besteht darin, bei AWS oder Azure ein Abonnement mit nutzungsbasierter oder jährlicher Zahlung abzuschließen.  Die zweite Möglichkeit besteht darin, Lizenzen direkt von NetApp zu erwerben. 
 ---
-= Informationen zur Lizenzierung in NetApp Copy and Sync
+= Lizenzierungsoptionen in NetApp Copy and Sync
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
