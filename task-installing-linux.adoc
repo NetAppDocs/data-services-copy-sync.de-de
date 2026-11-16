@@ -28,7 +28,7 @@ Wenn Sie eine neue Datenbrokergruppe für NetApp Copy and Sync erstellen, wähle
 +
 CentOS Stream wird nicht unterstützt.
 
-** Red Hat Enterprise Linux 8.5, 8.8, 8.9 und 9.4
+** Red Hat Enterprise Linux 8.5, 8.8, 8.9, 9.4 und 9.8
 ** Rocky Linux 9
 ** Ubuntu Server 20.04 LTS, 23.04 LTS und 24.04 LTS
 ** SUSE Linux Enterprise Server 15 SP1
