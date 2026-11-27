@@ -573,7 +573,7 @@ Wir haben zusätzliche Möglichkeiten hinzugefügt, Synchronisierungsbeziehungen
 
 Sie können jetzt auf der Seite „Systeme“ eine Synchronisierungsbeziehung einrichten, indem Sie ein System per Drag & Drop auf ein anderes ziehen.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-drag-and-drop.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:screenshot-enable-drag-and-drop.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 
 
@@ -581,7 +581,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 Sie können jetzt eine Synchronisierungsbeziehung für Azure Blob Storage oder für Google Cloud Storage einrichten, indem Sie das System auf der Seite „Systeme“ auswählen und dann im rechten Bereich die Synchronisierungsoption auswählen.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-panel.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:screenshot-enable-panel.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 
 
@@ -714,7 +714,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationship
 
 Für Synchronisierungsbeziehungen ist jetzt eine neue Einstellung *Benachrichtigungen* verfügbar.  Mit dieser Einstellung können Sie auswählen, ob Sie Cloud Sync -Benachrichtigungen im Benachrichtigungscenter der NetApp Konsole erhalten möchten.  Sie können Benachrichtigungen für erfolgreiche, fehlgeschlagene und abgebrochene Datensynchronisierungen aktivieren.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-notification-center.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
+image:screenshot-notification-center.png["Ein Screenshot, der das Benachrichtigungscenter in der NetApp Console zeigt."]
 
 https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["Weitere Informationen zum Ändern der Einstellungen für eine Synchronisierungsbeziehung"].
 
@@ -744,7 +744,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-data-brokers
 
 Sie können jetzt den Inhalt des Synchronisierungs-Dashboards filtern, um Synchronisierungsbeziehungen mit einem bestimmten Status leichter zu finden.  Sie können beispielsweise nach Synchronisierungsbeziehungen filtern, die den Status „Fehlgeschlagen“ haben.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-filter.png["Ein Screenshot, der die Option „Nach Synchronisierungsstatus filtern“ oben im Dashboard zeigt."]
+image:screenshot-sync-filter.png["Ein Screenshot, der die Option „Nach Synchronisierungsstatus filtern“ oben im Dashboard zeigt."]
 
 
 
@@ -758,7 +758,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 Sie sortieren das Dashboard jetzt nach dem Namen der Synchronisierungsbeziehung.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-sort.png["Ein Screenshot, der die im Dashboard verfügbare Option „Nach Namen sortieren“ zeigt."]
+image:screenshot-sync-sort.png["Ein Screenshot, der die im Dashboard verfügbare Option „Nach Namen sortieren“ zeigt."]
 
 
 
@@ -767,7 +767,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 In der vorherigen Version haben wir die Cloud Sync Integration mit Cloud Data Sense eingeführt.  In diesem Update haben wir die Integration verbessert, indem wir die Erstellung der Synchronisierungsbeziehung vereinfacht haben.  Nachdem Sie eine Datensynchronisierung von Cloud Data Sense aus gestartet haben, sind alle Quellinformationen in einem einzigen Schritt enthalten und Sie müssen nur einige wichtige Details eingeben.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-data-sense.png["Ein Screenshot, der die Data Sense-Integrationsseite zeigt, die nach dem Starten einer neuen Synchronisierung direkt von Cloud Data Sense angezeigt wird."]
+image:screenshot-sync-data-sense.png["Ein Screenshot, der die Data Sense-Integrationsseite zeigt, die nach dem Starten einer neuen Synchronisierung direkt von Cloud Data Sense angezeigt wird."]
 
 
 
@@ -783,11 +783,11 @@ Wir haben die Art und Weise geändert, wie Sie mit Datenbrokern interagieren, in
 
 Wenn Sie beispielsweise eine neue Synchronisierungsbeziehung erstellen, wählen Sie die Datenbroker-_Gruppe_ aus, die mit der Beziehung verwendet werden soll, und nicht einen bestimmten Datenbroker.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-select-data-broker-group.png["Ein Screenshot des Assistenten „Synchronisierungsbeziehung“, der die Auswahl der Datenbrokergruppe zeigt."]
+image:screenshot-sync-select-data-broker-group.png["Ein Screenshot des Assistenten „Synchronisierungsbeziehung“, der die Auswahl der Datenbrokergruppe zeigt."]
 
 Auf der Registerkarte *Datenbroker verwalten* zeigen wir auch die Anzahl der Synchronisierungsbeziehungen an, die eine Datenbrokergruppe verwaltet.
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-group-relationships.png["Ein Screenshot der Seite „Datenbroker verwalten“, der eine Datenbrokergruppe und Details zu dieser Gruppe anzeigt, einschließlich der Anzahl der von ihr verwalteten Beziehungen."]
+image:screenshot-sync-group-relationships.png["Ein Screenshot der Seite „Datenbroker verwalten“, der eine Datenbrokergruppe und Details zu dieser Gruppe anzeigt, einschließlich der Anzahl der von ihr verwalteten Beziehungen."]
 
 
 
